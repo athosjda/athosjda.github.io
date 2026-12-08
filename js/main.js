@@ -128,6 +128,21 @@
     renderProjects();
     renderTeaching();
     renderCV();
+    renderMath();
+  }
+
+  function renderMath(container) {
+    if (typeof window.renderMathInElement !== "function") return;
+    try {
+      window.renderMathInElement(container || document.getElementById("main-content") || document.body, {
+        delimiters: [
+          { left: "$$", right: "$$", display: true },
+          { left: "$", right: "$", display: false }
+        ],
+        ignoredTags: ["script", "noscript", "style", "textarea", "pre", "code"],
+        throwOnError: false
+      });
+    } catch (e) {}
   }
 
   function setText(id, text) {
@@ -157,7 +172,9 @@
       eduEl.innerHTML = data.about.education
         .map((edu) => {
           const areaStr = edu.area ? ` · ${t(edu.area)}` : "";
-          const statusStr = edu.status ? ` · ${t(edu.status)}` : "";
+          const statusHtml = edu.status
+            ? `<span class="edu-status-pill">${escapeHtml(t(edu.status))}</span>`
+            : "";
           const thesisHtml = edu.thesis
             ? `<div class="edu-thesis">“${t(edu.thesis)}”</div>`
             : "";
@@ -173,7 +190,7 @@
               <span class="edu-icon">${ICONS.cap}</span>
               <div class="edu-body">
                 <div class="edu-degree">${escapeHtml(t(edu.degree))}${escapeHtml(areaStr)}</div>
-                <div class="edu-meta">${escapeHtml(t(edu.institution))} · ${escapeHtml(edu.period)}${escapeHtml(statusStr)}</div>
+                <div class="edu-meta"><span>${escapeHtml(t(edu.institution))} · ${escapeHtml(edu.period)}</span>${statusHtml}</div>
                 ${thesisHtml}
                 ${advisorsHtml}
               </div>
@@ -317,6 +334,8 @@
         if (pub) openBibtexModal(pub);
       });
     });
+
+    renderMath(listEl);
   }
 
   function renderProjectFilters() {
@@ -389,6 +408,8 @@
         `;
       })
       .join("");
+
+    renderMath(grid);
   }
 
   function renderTeaching() {

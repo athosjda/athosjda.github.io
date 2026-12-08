@@ -187,26 +187,26 @@ window.PORTFOLIO_DATA = {
   about: {
     paragraphs: {
       pt: [
-        "Sou bacharel e mestrando em <strong>Ciência da Computação</strong> pelo Instituto de Informática da <strong>Universidade Federal de Goiás (UFG)</strong>, com bolsa do CNPq. Minha pesquisa atual concentra-se em <strong>Teoria dos Grafos</strong>, investigando propriedades estruturais de classes restritas — como grafos com poucos P<sub>4</sub>, cografos e grafos de Cayley H<sub>&ell;,p</sub> — com foco em homomorfismos, coloração e problemas de atribuição de papéis.",
+        "Sou bacharel e mestrando em <strong>Ciência da Computação</strong> pelo Instituto de Informática da <strong>Universidade Federal de Goiás (UFG)</strong>, com bolsa do CNPq. Minha pesquisa atual concentra-se em <strong>Teoria dos Grafos</strong>, investigando propriedades estruturais de classes restritas — como grafos com poucos $P_4$, cografos e grafos de Cayley $H_{\\ell,p}$ — com foco em homomorfismos, coloração e problemas de atribuição de papéis.",
         "Além da pesquisa teórica, possuo forte interesse em <strong>Pesquisa Operacional</strong>, <strong>Otimização Combinatória</strong> e <strong>Ciência de Dados</strong>, explorando como modelagem matemática e métodos computacionais em Python podem apoiar a análise de dados, a otimização de processos e a tomada de decisões complexas.",
         "Atuei como <strong>Professor Substituto no IF Goiano</strong> ministrando disciplinas de graduação em Algoritmos, Programação e Banco de Dados, coordenei projetos de extensão voltados à Olimpíada Brasileira de Informática (OBI) e participei por cinco edições da <strong>Maratona de Programação da SBC</strong>."
       ],
       en: [
-        "I am a Computer Science graduate and <strong>M.Sc. candidate</strong> at the Institute of Informatics, <strong>Federal University of Goiás (UFG)</strong>, supported by a CNPq scholarship. My current research focuses on <strong>Graph Theory</strong>, studying structural properties of specialized graph classes — including few-P<sub>4</sub> graphs, cographs, and Cayley graphs H<sub>&ell;,p</sub> — with emphasis on graph homomorphisms, coloring, and role assignment problems.",
+        "I am a Computer Science graduate and <strong>M.Sc. candidate</strong> at the Institute of Informatics, <strong>Federal University of Goiás (UFG)</strong>, supported by a CNPq scholarship. My current research focuses on <strong>Graph Theory</strong>, studying structural properties of specialized graph classes — including few-$P_4$ graphs, cographs, and Cayley graphs $H_{\\ell,p}$ — with emphasis on graph homomorphisms, coloring, and role assignment problems.",
         "Alongside theoretical computer science, I am deeply interested in <strong>Operations Research</strong>, <strong>Combinatorial Optimization</strong>, and <strong>Data Science</strong>, investigating how mathematical modeling and Python-based computational methods support data analysis, process optimization, and decision-making.",
         "Previously, I served as a <strong>Substitute Lecturer at IF Goiano</strong> teaching undergraduate courses in Algorithms, Programming, and Databases, coordinated outreach initiatives for the Brazilian Olympiad in Informatics (OBI), and competed in five regional editions of the <strong>SBC Programming Marathon (ICPC Brazil)</strong>."
       ]
     },
     interests: {
       pt: [
-        "Teoria dos Grafos (grafos com poucos P<sub>4</sub>, cografos e grafos de Cayley)",
+        "Teoria dos Grafos (grafos com poucos $P_4$, cografos e grafos de Cayley)",
         "Atribuição de Papéis, Homomorfismos e Coloração de Grafos",
         "Pesquisa Operacional e Otimização Combinatória",
         "Projeto e Análise de Algoritmos e Complexidade Computacional",
         "Ciência de Dados, Estatística e Modelagem em Python"
       ],
       en: [
-        "Graph Theory (few-P<sub>4</sub> graphs, cographs, and Cayley graphs)",
+        "Graph Theory (few-$P_4$ graphs, cographs, and Cayley graphs)",
         "Role Assignment, Graph Homomorphisms, and Graph Coloring",
         "Operations Research and Combinatorial Optimization",
         "Algorithm Design, Analysis, and Computational Complexity",
@@ -233,8 +233,8 @@ window.PORTFOLIO_DATA = {
           en: "In progress · CNPq Fellow"
         },
         thesis: {
-          pt: "Atribuição de Papéis em Grafos com Poucos P<sub>4</sub>'s",
-          en: "Role Assignment in Few-P<sub>4</sub> Graphs"
+          pt: "Atribuição de Papéis em Grafos com Poucos $P_4$'s",
+          en: "Role Assignment in Few-$P_4$ Graphs"
         },
         advisor: "Profa. Dra. Márcia Rodrigues Cappelle Santana",
         coadvisor: "Prof. Dr. Julliano Rosa Nascimento"
@@ -280,8 +280,8 @@ window.PORTFOLIO_DATA = {
         en: "Graph Coloring Problems and Variations: Complexity, Algorithms, and Characterizations"
       },
       description: {
-        pt: "Investigação de problemas de coloração de vértices e arestas em grafos e suas variações — incluindo atribuição de papéis e homomorfismos localmente sobrejetivos — visando caracterizações estruturais e algoritmos eficientes para classes como grafos com poucos P<sub>4</sub> e cografos.",
-        en: "Investigation of vertex and edge coloring problems in graphs and related variations — including role assignment and locally surjective homomorphisms — aiming at structural characterizations and efficient algorithms for graph classes such as few-P<sub>4</sub> graphs and cographs."
+        pt: "Investigação de problemas de coloração de vértices e arestas em grafos e suas variações — incluindo atribuição de papéis e homomorfismos localmente sobrejetivos — visando caracterizações estruturais e algoritmos eficientes para classes como grafos com poucos $P_4$ e cografos.",
+        en: "Investigation of vertex and edge coloring problems in graphs and related variations — including role assignment and locally surjective homomorphisms — aiming at structural characterizations and efficient algorithms for graph classes such as few-$P_4$ graphs and cographs."
       },
       coordinator: "Profa. Dra. Márcia Rodrigues Cappelle Santana",
       members: "Márcia R. Cappelle, Julliano R. Nascimento, Erika M. M. Coelho, Hebert C. da Silva, Diane Castonguay, Robson M. de Oliveira, Athos José de Araújo"
@@ -294,8 +294,8 @@ window.PORTFOLIO_DATA = {
           en: "Structural Graph Theory"
         },
         description: {
-          pt: "Decomposição modular, grafos P<sub>4</sub>-redutíveis, cografos, grafos de Cayley H<sub>&ell;,p</sub> e caracterizações para atribuição de papéis e coloração.",
-          en: "Modular decomposition, P<sub>4</sub>-reducible graphs, cographs, Cayley graphs H<sub>&ell;,p</sub>, and structural characterizations for role assignment and coloring."
+          pt: "Decomposição modular, grafos $P_4$-redutíveis, cografos, grafos de Cayley $H_{\\ell,p}$ e caracterizações para atribuição de papéis e coloração.",
+          en: "Modular decomposition, $P_4$-reducible graphs, cographs, Cayley graphs $H_{\\ell,p}$, and structural characterizations for role assignment and coloring."
         }
       },
       {
@@ -333,7 +333,7 @@ window.PORTFOLIO_DATA = {
         en: "Full Paper · Accepted"
       },
       statusAccent: "highlight",
-      title: "Sobre atribuição de papéis em grafos P<sub>4</sub>-redutíveis",
+      title: "Sobre atribuição de papéis em grafos $P_4$-redutíveis",
       authors: [
         { name: "Athos José de Araújo", me: true },
         { name: "Márcia Rodrigues Cappelle", me: false },
@@ -343,7 +343,7 @@ window.PORTFOLIO_DATA = {
         pt: "LVIII Simpósio Brasileiro de Pesquisa Operacional (SBPO 2026) — Belo Horizonte, MG",
         en: "58th Brazilian Symposium on Operations Research (SBPO 2026) — Belo Horizonte, Brazil"
       },
-      keywords: ["Atribuição de Papéis", "Grafos P4-redutíveis", "Teoria dos Grafos"],
+      keywords: ["Atribuição de Papéis", "Grafos $P_4$-redutíveis", "Teoria dos Grafos"],
       url: "https://eventos.galoa.com.br/sbpo-2026/page/7035-inicio",
       bibtex: `@inproceedings{araujo2026sbpo,
   author    = {Ara{\\'u}jo, Athos Jos{\\'e} de and Cappelle, M{\\'a}rcia Rodrigues and Nascimento, Julliano Rosa},
@@ -362,7 +362,7 @@ window.PORTFOLIO_DATA = {
         pt: "Resumo Expandido",
         en: "Extended Abstract"
       },
-      title: "p-Role Assignment for Cayley Graph H<sub>&ell;,p</sub>",
+      title: "$p$-Role Assignment for Cayley Graph $H_{\\ell,p}$",
       authors: [
         { name: "Athos José de Araújo", me: true },
         { name: "P. F. C. Cazon", me: false },
@@ -394,7 +394,7 @@ window.PORTFOLIO_DATA = {
         pt: "Resumo em Evento Internacional",
         en: "International Workshop Abstract"
       },
-      title: "Edge Coloring of the Graph H<sub>&ell;,p</sub>",
+      title: "Edge Coloring of the Graph $H_{\\ell,p}$",
       authors: [
         { name: "Athos José de Araújo", me: true },
         { name: "André da Cunha Ribeiro", me: false }
@@ -422,7 +422,7 @@ window.PORTFOLIO_DATA = {
         pt: "Resumo Expandido",
         en: "Extended Abstract"
       },
-      title: "Coloração Total nos Grafos de Cayley H<sub>&ell;,p</sub>",
+      title: "Coloração Total nos Grafos de Cayley $H_{\\ell,p}$",
       authors: [
         { name: "Thaynara dos Santos Teixeira", me: false },
         { name: "Athos José de Araújo", me: true },
@@ -432,7 +432,7 @@ window.PORTFOLIO_DATA = {
         pt: "LV Simpósio Brasileiro de Pesquisa Operacional (SBPO 2023) — São José dos Campos, SP · TAG – Teoria e Algoritmos em Grafos, v. 55",
         en: "55th Brazilian Symposium on Operations Research (SBPO 2023) — São José dos Campos, Brazil · TAG Track, Vol. 55"
       },
-      keywords: ["Grafos de Cayley", "Grafo Hℓ,p", "Coloração Total"],
+      keywords: ["Grafos de Cayley", "Grafo $H_{\\ell,p}$", "Coloração Total"],
       url: "https://proceedings.science/sbpo-2023/trabalhos/coloracao-total-nos-grafos-de-cayley-hlp",
       bibtex: `@inproceedings{teixeira2023sbpo,
   author    = {Teixeira, Thaynara dos Santos and Ara{\\'u}jo, Athos Jos{\\'e} de and Ribeiro, Andr{\\'e} da Cunha},
@@ -460,7 +460,7 @@ window.PORTFOLIO_DATA = {
         pt: "Bacharelado em Ciência da Computação — Instituto Federal Goiano, Campus Rio Verde · Orientador: Prof. Dr. André da Cunha Ribeiro",
         en: "B.Sc. in Computer Science — IF Goiano, Rio Verde Campus · Advisor: Prof. Dr. André da Cunha Ribeiro"
       },
-      keywords: ["Algoritmo Evolutivo (1+1) EA", "Emparelhamento Máximo", "Blossom de Edmonds"],
+      keywords: ["Algoritmo Evolutivo $(1+1)$ EA", "Emparelhamento Máximo", "Blossom de Edmonds"],
       codeUrl: "https://github.com/athosjda/TC-ECMP",
       bibtex: `@mastersthesis{araujo2023tcc,
   type   = {Trabalho de Conclus{\\~a}o de Curso (Gradua{\\c{c}}{\\~a}o em Ci{\\^e}ncia da Computa{\\c{c}}{\\~a}o)},
@@ -543,8 +543,8 @@ window.PORTFOLIO_DATA = {
       period: "2023",
       badge: "Python · Otimização",
       description: {
-        pt: "Implementação experimental do Trabalho de Conclusão de Curso comparando o algoritmo evolutivo (1+1) EA ao algoritmo Blossom de Edmonds para o problema de emparelhamento de cardinalidade máxima.",
-        en: "Experimental codebase from my B.Sc. thesis comparing the (1+1) Evolutionary Algorithm against Edmonds' Blossom algorithm for Maximum Cardinality Matching."
+        pt: "Implementação experimental do Trabalho de Conclusão de Curso comparando o algoritmo evolutivo $(1+1)$-EA ao algoritmo Blossom de Edmonds para o problema de emparelhamento de cardinalidade máxima.",
+        en: "Experimental codebase from my B.Sc. thesis comparing the $(1+1)$-EA evolutionary algorithm against Edmonds' Blossom algorithm for Maximum Cardinality Matching."
       },
       tags: ["Python", "Graph Matching", "Evolutionary Algorithms", "GPLv3"],
       url: "https://github.com/athosjda/TC-ECMP"

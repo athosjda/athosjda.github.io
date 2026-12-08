@@ -6,8 +6,9 @@ O layout adota uma abordagem híbrida inspirada no [AcademicPages](https://githu
 
 ## Recursos
 
+- **Paleta "Euler & Turing" (Azul-Índigo + Ardósia + Âmbar/Ouro):** calibrada para leitura editorial, fórmulas matemáticas e blocos de código em modo claro (`#F9FAFB` / `#1E40AF` / `#B45309`) e modo escuro (`#0F172A` / `#60A5FA` / `#FBBF24`).
+- **Tipografia Acadêmica & KaTeX:** títulos em *Newsreader*, texto em *Inter*, código/BibTeX em *JetBrains Mono* e equações ($P_4$, $H_{\ell,p}$, $(1+1)\text{-EA}$) renderizadas nativamente via **KaTeX**.
 - **Bilíngue (PT-BR / EN):** alternância instantânea com persistência em `localStorage`.
-- **Modo Claro & Escuro:** detecção automática da preferência do sistema + alternador manual sem *flash* visual.
 - **Publicações com Filtros & BibTeX:** filtragem por categoria (artigos completos, resumos expandidos, resumos/TCC e apresentações) e modal de citação BibTeX com cópia em um clique.
 - **Projetos de Software & Extensão:** separação entre repositórios do GitHub e projetos de extensão/ensino.
 - **CV pronto para impressão / PDF:** botão *Imprimir / Salvar CV* com folha de estilos `@media print`.

@@ -287,7 +287,7 @@ window.PORTFOLIO_DATA = {
     },
     pillars: [
       {
-        icon: "graph",
+        code: "01",
         title: {
           pt: "Teoria dos Grafos",
           en: "Graph Theory"
@@ -298,7 +298,7 @@ window.PORTFOLIO_DATA = {
         }
       },
       {
-        icon: "optimization",
+        code: "02",
         title: {
           pt: "Pesquisa Operacional",
           en: "Operations Research"
@@ -309,7 +309,7 @@ window.PORTFOLIO_DATA = {
         }
       },
       {
-        icon: "data",
+        code: "03",
         title: {
           pt: "Ciência de Dados",
           en: "Data Science"
@@ -319,7 +319,29 @@ window.PORTFOLIO_DATA = {
           en: "Exploratory analysis, statistics, and predictive models in Python, including flight delay prediction with ANAC aviation data."
         }
       }
-    ]
+    ],
+    diagram: {
+      eyebrow: {
+        pt: "Fig. 1 · 2-atribuição de papéis",
+        en: "Fig. 1 · 2-role assignment"
+      },
+      caption: {
+        pt: "Homomorfismo localmente sobrejetivo $r : G \\to R$ no grafo $P_4$-redutível $G = P_4 \\vee K_1$: vértices de papel $1$ têm vizinhança $\\{2\\}$ e vértices de papel $2$ têm vizinhança $\\{1, 2\\}$.",
+        en: "Locally surjective homomorphism $r : G \\to R$ on the $P_4$-reducible graph $G = P_4 \\vee K_1$: role-$1$ vertices see $\\{2\\}$ and role-$2$ vertices see $\\{1, 2\\}$."
+      },
+      role1Label: {
+        pt: "Papel 1",
+        en: "Role 1"
+      },
+      role2Label: {
+        pt: "Papel 2",
+        en: "Role 2"
+      },
+      ariaLabel: {
+        pt: "Diagrama de uma 2-atribuição de papéis em um grafo P4-redutível mapeado para o grafo de papéis R",
+        en: "Diagram of a 2-role assignment on a P4-reducible graph mapped onto the role graph R"
+      }
+    }
   },
 
   publications: [

@@ -35,14 +35,11 @@
   }
 
   const ICONS = {
-    cap: `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>`,
-    graph: `<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="18" r="2.5"/><circle cx="9" cy="6" r="2.5"/><circle cx="15" cy="17" r="2.5"/><circle cx="19" cy="6" r="2.5"/><path d="M6.2 15.8 8 8.3M10.4 8l3.5 6.8M16.1 14.8 18 8.3"/></svg>`,
-    optimization: `<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-7"/></svg>`,
-    data: `<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/></svg>`,
-    trophy: `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>`,
-    external: `<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>`,
-    quote: `<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>`,
-    code: `<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>`
+    cap: `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>`,
+    trophy: `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>`,
+    external: `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>`,
+    quote: `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>`,
+    code: `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>`
   };
 
   function renderUI() {
@@ -223,14 +220,102 @@
       pillarsEl.innerHTML = data.research.pillars
         .map(
           (pillar) => `
-          <article class="pillar-card">
-            <div class="pillar-icon">${ICONS[pillar.icon] || ICONS.graph}</div>
-            <h3 class="pillar-title">${escapeHtml(t(pillar.title))}</h3>
-            <p class="pillar-desc">${t(pillar.description)}</p>
-          </article>
+          <li class="research-line-item">
+            <span class="research-line-code">${escapeHtml(pillar.code)}</span>
+            <div class="research-line-body">
+              <h3 class="pillar-title">${escapeHtml(t(pillar.title))}</h3>
+              <p class="pillar-desc">${t(pillar.description)}</p>
+            </div>
+          </li>
         `
         )
         .join("");
+    }
+
+    const figureEl = document.getElementById("role-graph-figure");
+    const dg = data.research.diagram;
+    if (figureEl && dg) {
+      figureEl.innerHTML = `
+        <div class="graph-figure-head">
+          <span class="graph-figure-eyebrow">${escapeHtml(t(dg.eyebrow))}</span>
+          <div class="graph-legend">
+            <span class="legend-item"><span class="legend-dot role-1"></span>${escapeHtml(t(dg.role1Label))}</span>
+            <span class="legend-item"><span class="legend-dot role-2"></span>${escapeHtml(t(dg.role2Label))}</span>
+          </div>
+        </div>
+        <svg class="role-graph-svg" viewBox="0 0 340 164" role="img" aria-label="${escapeHtml(t(dg.ariaLabel))}">
+          <!-- Subtle coordinate paper grid -->
+          <defs>
+            <pattern id="paper-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+              <path d="M 20 0 L 0 0 0 20" fill="none" stroke="var(--border)" stroke-width="0.6" opacity="0.55"/>
+            </pattern>
+            <marker id="map-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M 1 1.5 L 8 5 L 1 8.5" fill="none" stroke="var(--text-muted)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </marker>
+          </defs>
+          <rect width="340" height="164" rx="8" fill="var(--bg)" opacity="0.7"/>
+          <rect width="340" height="164" rx="8" fill="url(#paper-grid)"/>
+
+          <!-- Left: P4-reducible Gem graph G = P4 v K1 -->
+          <text x="104" y="20" text-anchor="middle" class="svg-graph-label">G = P₄ ∨ K₁</text>
+          <!-- Universal vertex u=(104, 46) edges to v1, v2, v3, v4 -->
+          <g stroke="var(--border-strong)" stroke-width="1.5" stroke-linecap="round">
+            <line x1="104" y1="46" x2="36" y2="122"/>
+            <line x1="104" y1="46" x2="80" y2="122"/>
+            <line x1="104" y1="46" x2="128" y2="122"/>
+            <line x1="104" y1="46" x2="172" y2="122"/>
+          </g>
+          <!-- Induced P4 path highlighted cleanly -->
+          <g stroke="var(--text)" stroke-width="2" stroke-linecap="round">
+            <line x1="36" y1="122" x2="80" y2="122"/>
+            <line x1="80" y1="122" x2="128" y2="122"/>
+            <line x1="128" y1="122" x2="172" y2="122"/>
+          </g>
+
+          <!-- Vertices of G: role 1 (amber) = {v1, v4}; role 2 (cobalt) = {v2, v3, u} -->
+          <g class="svg-node-role2">
+            <circle cx="104" cy="46" r="11"/>
+            <text x="104" y="50" text-anchor="middle">2</text>
+            <circle cx="80" cy="122" r="11"/>
+            <text x="80" y="126" text-anchor="middle">2</text>
+            <circle cx="128" cy="122" r="11"/>
+            <text x="128" y="126" text-anchor="middle">2</text>
+          </g>
+          <g class="svg-node-role1">
+            <circle cx="36" cy="122" r="11"/>
+            <text x="36" y="126" text-anchor="middle">1</text>
+            <circle cx="172" cy="122" r="11"/>
+            <text x="172" y="126" text-anchor="middle">1</text>
+          </g>
+          <!-- Vertex names -->
+          <g class="svg-vertex-id" text-anchor="middle">
+            <text x="122" y="42">u</text>
+            <text x="36" y="147">v₁</text>
+            <text x="80" y="147">v₂</text>
+            <text x="128" y="147">v₃</text>
+            <text x="172" y="147">v₄</text>
+          </g>
+
+          <!-- Mapping arrow r -->
+          <line x1="196" y1="88" x2="236" y2="88" stroke="var(--text-muted)" stroke-width="1.5" marker-end="url(#map-arrow)"/>
+          <text x="216" y="79" text-anchor="middle" class="svg-map-label">r</text>
+
+          <!-- Right: Role graph R (1 -- 2 with self-loop at 2) -->
+          <text x="284" y="20" text-anchor="middle" class="svg-graph-label">R</text>
+          <!-- Self-loop on vertex 2 -->
+          <path d="M 277 110 C 266 146, 302 146, 291 110" fill="none" stroke="var(--text)" stroke-width="1.75"/>
+          <line x1="284" y1="54" x2="284" y2="106" stroke="var(--text)" stroke-width="1.75"/>
+          <g class="svg-node-role1">
+            <circle cx="284" cy="54" r="12"/>
+            <text x="284" y="58" text-anchor="middle">1</text>
+          </g>
+          <g class="svg-node-role2">
+            <circle cx="284" cy="106" r="12"/>
+            <text x="284" y="110" text-anchor="middle">2</text>
+          </g>
+        </svg>
+        <figcaption class="graph-figure-caption">${t(dg.caption)}</figcaption>
+      `;
     }
   }
 

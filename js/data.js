@@ -1,7 +1,6 @@
 /**
- * Academic Portfolio Data — Athos José de Araújo
- * Bilingual dataset (pt / en). Edit this file to update publications, projects,
- * teaching experience, education, and skills without touching layout code.
+ * Dados do portfólio acadêmico — Athos José de Araújo
+ * Edite este arquivo para atualizar publicações, projetos, docência, formação e habilidades.
  */
 window.PORTFOLIO_DATA = {
   profile: {
@@ -41,7 +40,7 @@ window.PORTFOLIO_DATA = {
 
   ui: {
     pt: {
-      pageTitle: "Athos José de Araújo — Portfólio Acadêmico",
+      pageTitle: "Athos José de Araújo — Ciência da Computação",
       nav: {
         about: "Sobre",
         research: "Pesquisa",
@@ -52,50 +51,50 @@ window.PORTFOLIO_DATA = {
       },
       actions: {
         copyEmail: "Copiar e-mail",
-        emailCopied: "E-mail copiado!",
-        printCv: "Imprimir / Salvar CV",
+        emailCopied: "E-mail copiado",
+        printCv: "Imprimir CV",
         viewLattes: "Currículo Lattes",
         viewCode: "Código",
-        viewPaper: "Publicação / Anais",
+        viewPaper: "Anais",
         bibtex: "BibTeX",
         copyBibtex: "Copiar BibTeX",
-        bibtexCopied: "BibTeX copiado!",
+        bibtexCopied: "BibTeX copiado",
         close: "Fechar",
-        skipToContent: "Ir para o conteúdo principal",
-        toggleTheme: "Alternar tema claro/escuro",
-        toggleMenu: "Abrir menu de navegação",
+        skipToContent: "Ir para o conteúdo",
+        toggleTheme: "Alternar tema",
+        toggleMenu: "Abrir menu",
         citationLabel: "Citação",
         sidebarLabel: "Perfil acadêmico",
         pubFiltersLabel: "Filtrar publicações",
         projFiltersLabel: "Filtrar projetos",
-        avatarAlt: "Retrato de Athos José de Araújo"
+        avatarAlt: "Foto de Athos José de Araújo"
       },
       sections: {
-        aboutTitle: "Sobre mim",
-        interestsTitle: "Áreas de Interesse",
-        educationTitle: "Formação Acadêmica",
-        researchTitle: "Pesquisa Atual",
-        researchSubtitle: "Investigação teórica e algorítmica em Teoria dos Grafos, Otimização Combinatória e aplicações analíticas.",
-        publicationsTitle: "Publicações & Produção Científica",
-        publicationsSubtitle: "Artigos em anais de congressos, resumos expandidos, trabalho de conclusão e apresentações acadêmicas.",
-        projectsTitle: "Projetos de Pesquisa, Software & Extensão",
-        projectsSubtitle: "Repositórios científicos, projetos de Ciência de Dados e iniciativas de extensão universitária.",
-        teachingTitle: "Docência, Monitoria & Competições",
-        teachingSubtitle: "Atuação no ensino superior, formação de estudantes em algoritmos e participação na Maratona de Programação da SBC.",
-        cvTitle: "Competências, Certificações & Idiomas",
-        cvSubtitle: "Resumo técnico complementar ao Currículo Lattes e ao perfil profissional."
+        aboutTitle: "Sobre",
+        interestsTitle: "Áreas de interesse",
+        educationTitle: "Formação",
+        researchTitle: "Pesquisa",
+        researchSubtitle: "Atribuição de papéis, coloração em grafos e otimização combinatória",
+        publicationsTitle: "Publicações",
+        publicationsSubtitle: "Artigos em eventos, resumos, TCC e apresentações",
+        projectsTitle: "Projetos",
+        projectsSubtitle: "Repositórios no GitHub e projetos de extensão no IF Goiano",
+        teachingTitle: "Ensino",
+        teachingSubtitle: "Aulas na graduação, monitorias e Maratona de Programação da SBC",
+        cvTitle: "Habilidades e idiomas",
+        cvSubtitle: "Resumo técnico complementar ao Lattes"
       },
       pubFilters: {
         all: "Todas",
-        full: "Artigos Completos",
-        extended: "Resumos Expandidos",
-        abstract: "Resumos & TCC",
+        full: "Artigos completos",
+        extended: "Resumos expandidos",
+        abstract: "Resumos e TCC",
         talk: "Apresentações"
       },
       projFilters: {
         all: "Todos",
-        software: "Software & GitHub",
-        outreach: "Extensão & Ensino"
+        software: "Código",
+        outreach: "Extensão"
       },
       labels: {
         advisor: "Orientação",
@@ -103,16 +102,16 @@ window.PORTFOLIO_DATA = {
         coordinator: "Coordenação",
         team: "Equipe",
         scholarship: "Fomento",
-        skillsResearch: "Pesquisa & Fundamentos",
-        skillsTech: "Tecnologias & Ferramentas",
-        certifications: "Certificações",
+        skillsResearch: "Pesquisa",
+        skillsTech: "Ferramentas",
+        certifications: "Cursos",
         languages: "Idiomas",
-        competitiveTitle: "Maratona de Programação & Eventos Científicos",
-        footerNote: "Última atualização baseada no Currículo Lattes e GitHub."
+        competitiveTitle: "Competições e eventos",
+        footerNote: "Dados do Lattes e GitHub"
       }
     },
     en: {
-      pageTitle: "Athos José de Araújo — Academic Portfolio",
+      pageTitle: "Athos José de Araújo — Computer Science",
       nav: {
         about: "About",
         research: "Research",
@@ -123,63 +122,63 @@ window.PORTFOLIO_DATA = {
       },
       actions: {
         copyEmail: "Copy email",
-        emailCopied: "Email copied!",
-        printCv: "Print / Save CV",
+        emailCopied: "Email copied",
+        printCv: "Print CV",
         viewLattes: "Lattes CV",
         viewCode: "Code",
-        viewPaper: "Proceedings / Link",
+        viewPaper: "Proceedings",
         bibtex: "BibTeX",
         copyBibtex: "Copy BibTeX",
-        bibtexCopied: "BibTeX copied!",
+        bibtexCopied: "BibTeX copied",
         close: "Close",
-        skipToContent: "Skip to main content",
-        toggleTheme: "Toggle light/dark theme",
-        toggleMenu: "Toggle navigation menu",
+        skipToContent: "Skip to content",
+        toggleTheme: "Toggle theme",
+        toggleMenu: "Open menu",
         citationLabel: "Citation",
         sidebarLabel: "Academic profile",
         pubFiltersLabel: "Filter publications",
         projFiltersLabel: "Filter projects",
-        avatarAlt: "Portrait of Athos José de Araújo"
+        avatarAlt: "Photo of Athos José de Araújo"
       },
       sections: {
-        aboutTitle: "About Me",
-        interestsTitle: "Research Interests",
+        aboutTitle: "About",
+        interestsTitle: "Research interests",
         educationTitle: "Education",
-        researchTitle: "Current Research",
-        researchSubtitle: "Theoretical and algorithmic research in Graph Theory, Combinatorial Optimization, and analytical computing.",
-        publicationsTitle: "Publications & Academic Output",
-        publicationsSubtitle: "Conference papers, extended abstracts, undergraduate thesis, and academic presentations.",
-        projectsTitle: "Research, Software & Outreach Projects",
-        projectsSubtitle: "Scientific codebases, Data Science projects, and university outreach initiatives.",
-        teachingTitle: "Teaching, Mentorship & Competitions",
-        teachingSubtitle: "Higher-education lecturing, algorithm tutoring, and competitive programming experience.",
-        cvTitle: "Skills, Certifications & Languages",
-        cvSubtitle: "Technical summary complementing the official CNPq Lattes CV and professional profile."
+        researchTitle: "Research",
+        researchSubtitle: "Role assignment, graph coloring, and combinatorial optimization",
+        publicationsTitle: "Publications",
+        publicationsSubtitle: "Conference papers, abstracts, thesis, and talks",
+        projectsTitle: "Projects",
+        projectsSubtitle: "GitHub repositories and outreach work at IF Goiano",
+        teachingTitle: "Teaching",
+        teachingSubtitle: "Undergraduate courses, tutoring, and the SBC Programming Marathon",
+        cvTitle: "Skills and languages",
+        cvSubtitle: "Technical summary alongside the Lattes CV"
       },
       pubFilters: {
         all: "All",
-        full: "Full Papers",
-        extended: "Extended Abstracts",
-        abstract: "Abstracts & Thesis",
+        full: "Full papers",
+        extended: "Extended abstracts",
+        abstract: "Abstracts & thesis",
         talk: "Talks"
       },
       projFilters: {
         all: "All",
-        software: "Software & GitHub",
-        outreach: "Outreach & Teaching"
+        software: "Code",
+        outreach: "Outreach"
       },
       labels: {
         advisor: "Advisor",
         coadvisor: "Co-advisor",
         coordinator: "Coordinator",
-        team: "Research Group",
+        team: "Group",
         scholarship: "Funding",
-        skillsResearch: "Research & Foundations",
-        skillsTech: "Languages & Tools",
-        certifications: "Certifications",
+        skillsResearch: "Research",
+        skillsTech: "Tools",
+        certifications: "Courses",
         languages: "Languages",
-        competitiveTitle: "Competitive Programming & Academic Service",
-        footerNote: "Updated from official CNPq Lattes CV and GitHub."
+        competitiveTitle: "Competitions and service",
+        footerNote: "Based on Lattes CV and GitHub"
       }
     }
   },
@@ -187,30 +186,30 @@ window.PORTFOLIO_DATA = {
   about: {
     paragraphs: {
       pt: [
-        "Sou bacharel e mestrando em <strong>Ciência da Computação</strong> pelo Instituto de Informática da <strong>Universidade Federal de Goiás (UFG)</strong>, com bolsa do CNPq. Minha pesquisa atual concentra-se em <strong>Teoria dos Grafos</strong>, investigando propriedades estruturais de classes restritas — como grafos com poucos $P_4$, cografos e grafos de Cayley $H_{\\ell,p}$ — com foco em homomorfismos, coloração e problemas de atribuição de papéis.",
-        "Além da pesquisa teórica, possuo forte interesse em <strong>Pesquisa Operacional</strong>, <strong>Otimização Combinatória</strong> e <strong>Ciência de Dados</strong>, explorando como modelagem matemática e métodos computacionais em Python podem apoiar a análise de dados, a otimização de processos e a tomada de decisões complexas.",
-        "Atuei como <strong>Professor Substituto no IF Goiano</strong> ministrando disciplinas de graduação em Algoritmos, Programação e Banco de Dados, coordenei projetos de extensão voltados à Olimpíada Brasileira de Informática (OBI) e participei por cinco edições da <strong>Maratona de Programação da SBC</strong>."
+        "Faço mestrado em <strong>Ciência da Computação</strong> no Instituto de Informática da <strong>UFG</strong>, com bolsa do CNPq. Trabalho com <strong>Teoria dos Grafos</strong>, em especial propriedades estruturais de grafos com poucos $P_4$, cografos e grafos de Cayley $H_{\\ell,p}$, aplicadas a homomorfismos, coloração e atribuição de papéis.",
+        "Também trabalho com <strong>Pesquisa Operacional</strong>, <strong>Otimização Combinatória</strong> e <strong>Ciência de Dados</strong>, usando modelagem matemática e Python para análise de dados e resolução de problemas combinatórios.",
+        "Fui <strong>professor substituto no IF Goiano</strong> (Campus Iporá), onde dei aula de Algoritmos, Programação e Banco de Dados e coordenei projetos de extensão ligados à OBI. Durante a graduação, participei de cinco edições da <strong>Maratona de Programação da SBC</strong>."
       ],
       en: [
-        "I am a Computer Science graduate and <strong>M.Sc. candidate</strong> at the Institute of Informatics, <strong>Federal University of Goiás (UFG)</strong>, supported by a CNPq scholarship. My current research focuses on <strong>Graph Theory</strong>, studying structural properties of specialized graph classes — including few-$P_4$ graphs, cographs, and Cayley graphs $H_{\\ell,p}$ — with emphasis on graph homomorphisms, coloring, and role assignment problems.",
-        "Alongside theoretical computer science, I am deeply interested in <strong>Operations Research</strong>, <strong>Combinatorial Optimization</strong>, and <strong>Data Science</strong>, investigating how mathematical modeling and Python-based computational methods support data analysis, process optimization, and decision-making.",
-        "Previously, I served as a <strong>Substitute Lecturer at IF Goiano</strong> teaching undergraduate courses in Algorithms, Programming, and Databases, coordinated outreach initiatives for the Brazilian Olympiad in Informatics (OBI), and competed in five regional editions of the <strong>SBC Programming Marathon (ICPC Brazil)</strong>."
+        "I am an <strong>M.Sc. student in Computer Science</strong> at the Institute of Informatics, <strong>Federal University of Goiás (UFG)</strong>, funded by a CNPq scholarship. My research is in <strong>Graph Theory</strong>, studying structural properties of few-$P_4$ graphs, cographs, and Cayley graphs $H_{\\ell,p}$ for homomorphisms, coloring, and role assignment.",
+        "I also work on <strong>Operations Research</strong>, <strong>Combinatorial Optimization</strong>, and <strong>Data Science</strong>, using mathematical modeling and Python for data analysis and combinatorial problem solving.",
+        "Before the master's, I worked as a <strong>substitute lecturer at IF Goiano</strong> (Iporá Campus), teaching undergraduate Algorithms, Programming, and Databases and coordinating outreach projects for the Brazilian Olympiad in Informatics (OBI). As an undergraduate, I competed in five regional editions of the <strong>SBC Programming Marathon (ICPC Brazil)</strong>."
       ]
     },
     interests: {
       pt: [
         "Teoria dos Grafos (grafos com poucos $P_4$, cografos e grafos de Cayley)",
-        "Atribuição de Papéis, Homomorfismos e Coloração de Grafos",
+        "Atribuição de papéis, homomorfismos e coloração de grafos",
         "Pesquisa Operacional e Otimização Combinatória",
-        "Projeto e Análise de Algoritmos e Complexidade Computacional",
-        "Ciência de Dados, Estatística e Modelagem em Python"
+        "Projeto e análise de algoritmos e complexidade computacional",
+        "Ciência de Dados, estatística e programação em Python"
       ],
       en: [
         "Graph Theory (few-$P_4$ graphs, cographs, and Cayley graphs)",
-        "Role Assignment, Graph Homomorphisms, and Graph Coloring",
+        "Role assignment, graph homomorphisms, and graph coloring",
         "Operations Research and Combinatorial Optimization",
-        "Algorithm Design, Analysis, and Computational Complexity",
-        "Data Science, Statistics, and Python Modeling"
+        "Algorithm design, analysis, and computational complexity",
+        "Data Science, statistics, and Python programming"
       ]
     },
     education: [
@@ -246,7 +245,7 @@ window.PORTFOLIO_DATA = {
         },
         institution: {
           pt: "Instituto Federal Goiano – Campus Rio Verde",
-          en: "Federal Institute of Goiás (IF Goiano) – Rio Verde Campus"
+          en: "IF Goiano – Rio Verde Campus"
         },
         period: "2016 – 2023",
         thesis: {
@@ -262,7 +261,7 @@ window.PORTFOLIO_DATA = {
         },
         institution: {
           pt: "Instituto Federal Goiano – Campus Rio Verde",
-          en: "Federal Institute of Goiás (IF Goiano) – Rio Verde Campus"
+          en: "IF Goiano – Rio Verde Campus"
         },
         period: "2014 – 2015"
       }
@@ -272,16 +271,16 @@ window.PORTFOLIO_DATA = {
   research: {
     featuredProject: {
       period: {
-        pt: "2025 – Atual · Projeto de Pesquisa (INF / UFG)",
-        en: "2025 – Present · Research Project (INF / UFG)"
+        pt: "2025 – atual · Projeto de pesquisa (INF / UFG)",
+        en: "2025 – present · Research project (INF / UFG)"
       },
       title: {
         pt: "Problemas de coloração e variações: complexidade, algoritmos e caracterizações",
         en: "Graph Coloring Problems and Variations: Complexity, Algorithms, and Characterizations"
       },
       description: {
-        pt: "Investigação de problemas de coloração de vértices e arestas em grafos e suas variações — incluindo atribuição de papéis e homomorfismos localmente sobrejetivos — visando caracterizações estruturais e algoritmos eficientes para classes como grafos com poucos $P_4$ e cografos.",
-        en: "Investigation of vertex and edge coloring problems in graphs and related variations — including role assignment and locally surjective homomorphisms — aiming at structural characterizations and efficient algorithms for graph classes such as few-$P_4$ graphs and cographs."
+        pt: "Estudo de coloração de vértices e arestas, atribuição de papéis e homomorfismos localmente sobrejetivos, buscando caracterizações estruturais e algoritmos eficientes para classes como grafos com poucos $P_4$ e cografos.",
+        en: "Study of vertex and edge coloring, role assignment, and locally surjective homomorphisms, aiming at structural characterizations and efficient algorithms for few-$P_4$ graphs and cographs."
       },
       coordinator: "Profa. Dra. Márcia Rodrigues Cappelle Santana",
       members: "Márcia R. Cappelle, Julliano R. Nascimento, Erika M. M. Coelho, Hebert C. da Silva, Diane Castonguay, Robson M. de Oliveira, Athos José de Araújo"
@@ -290,34 +289,34 @@ window.PORTFOLIO_DATA = {
       {
         icon: "graph",
         title: {
-          pt: "Teoria Estrutural dos Grafos",
-          en: "Structural Graph Theory"
+          pt: "Teoria dos Grafos",
+          en: "Graph Theory"
         },
         description: {
-          pt: "Decomposição modular, grafos $P_4$-redutíveis, cografos, grafos de Cayley $H_{\\ell,p}$ e caracterizações para atribuição de papéis e coloração.",
-          en: "Modular decomposition, $P_4$-reducible graphs, cographs, Cayley graphs $H_{\\ell,p}$, and structural characterizations for role assignment and coloring."
+          pt: "Decomposição modular, grafos $P_4$-redutíveis, cografos e grafos de Cayley $H_{\\ell,p}$ em problemas de coloração e atribuição de papéis.",
+          en: "Modular decomposition, $P_4$-reducible graphs, cographs, and Cayley graphs $H_{\\ell,p}$ for coloring and role assignment."
         }
       },
       {
         icon: "optimization",
         title: {
-          pt: "Pesquisa Operacional & Otimização",
-          en: "Operations Research & Optimization"
+          pt: "Pesquisa Operacional",
+          en: "Operations Research"
         },
         description: {
-          pt: "Otimização combinatória, algoritmos evolutivos aplicados a emparelhamento em grafos e análise de complexidade computacional.",
-          en: "Combinatorial optimization, evolutionary algorithms applied to graph matching, and computational complexity analysis."
+          pt: "Otimização combinatória, algoritmos evolutivos aplicados a emparelhamento em grafos e análise de complexidade.",
+          en: "Combinatorial optimization, evolutionary algorithms for graph matching, and complexity analysis."
         }
       },
       {
         icon: "data",
         title: {
-          pt: "Ciência de Dados & Computação",
-          en: "Data Science & Computing"
+          pt: "Ciência de Dados",
+          en: "Data Science"
         },
         description: {
-          pt: "Modelagem estatística, análise exploratória e preditiva em Python (ex.: previsão de atrasos de voos com dados públicos da ANAC).",
-          en: "Statistical modeling, exploratory and predictive analytics in Python (e.g., flight delay prediction using public ANAC aviation datasets)."
+          pt: "Análise exploratória, estatística e modelos preditivos em Python, como a previsão de atrasos de voos com dados da ANAC.",
+          en: "Exploratory analysis, statistics, and predictive models in Python, including flight delay prediction with ANAC aviation data."
         }
       }
     ]
@@ -329,8 +328,8 @@ window.PORTFOLIO_DATA = {
       year: 2026,
       category: "full",
       badge: {
-        pt: "Artigo Completo · Aceito",
-        en: "Full Paper · Accepted"
+        pt: "Artigo completo · Aceito",
+        en: "Full paper · Accepted"
       },
       statusAccent: "highlight",
       title: "Sobre atribuição de papéis em grafos $P_4$-redutíveis",
@@ -343,7 +342,7 @@ window.PORTFOLIO_DATA = {
         pt: "LVIII Simpósio Brasileiro de Pesquisa Operacional (SBPO 2026) — Belo Horizonte, MG",
         en: "58th Brazilian Symposium on Operations Research (SBPO 2026) — Belo Horizonte, Brazil"
       },
-      keywords: ["Atribuição de Papéis", "Grafos $P_4$-redutíveis", "Teoria dos Grafos"],
+      keywords: ["Atribuição de papéis", "Grafos $P_4$-redutíveis", "Teoria dos Grafos"],
       url: "https://eventos.galoa.com.br/sbpo-2026/page/7035-inicio",
       bibtex: `@inproceedings{araujo2026sbpo,
   author    = {Ara{\\'u}jo, Athos Jos{\\'e} de and Cappelle, M{\\'a}rcia Rodrigues and Nascimento, Julliano Rosa},
@@ -359,8 +358,8 @@ window.PORTFOLIO_DATA = {
       year: 2026,
       category: "extended",
       badge: {
-        pt: "Resumo Expandido",
-        en: "Extended Abstract"
+        pt: "Resumo expandido",
+        en: "Extended abstract"
       },
       title: "$p$-Role Assignment for Cayley Graph $H_{\\ell,p}$",
       authors: [
@@ -391,8 +390,8 @@ window.PORTFOLIO_DATA = {
       year: 2024,
       category: "abstract",
       badge: {
-        pt: "Resumo em Evento Internacional",
-        en: "International Workshop Abstract"
+        pt: "Resumo em evento",
+        en: "Workshop abstract"
       },
       title: "Edge Coloring of the Graph $H_{\\ell,p}$",
       authors: [
@@ -419,8 +418,8 @@ window.PORTFOLIO_DATA = {
       year: 2023,
       category: "extended",
       badge: {
-        pt: "Resumo Expandido",
-        en: "Extended Abstract"
+        pt: "Resumo expandido",
+        en: "Extended abstract"
       },
       title: "Coloração Total nos Grafos de Cayley $H_{\\ell,p}$",
       authors: [
@@ -432,7 +431,7 @@ window.PORTFOLIO_DATA = {
         pt: "LV Simpósio Brasileiro de Pesquisa Operacional (SBPO 2023) — São José dos Campos, SP · TAG – Teoria e Algoritmos em Grafos, v. 55",
         en: "55th Brazilian Symposium on Operations Research (SBPO 2023) — São José dos Campos, Brazil · TAG Track, Vol. 55"
       },
-      keywords: ["Grafos de Cayley", "Grafo $H_{\\ell,p}$", "Coloração Total"],
+      keywords: ["Grafos de Cayley", "Grafo $H_{\\ell,p}$", "Coloração total"],
       url: "https://proceedings.science/sbpo-2023/trabalhos/coloracao-total-nos-grafos-de-cayley-hlp",
       bibtex: `@inproceedings{teixeira2023sbpo,
   author    = {Teixeira, Thaynara dos Santos and Ara{\\'u}jo, Athos Jos{\\'e} de and Ribeiro, Andr{\\'e} da Cunha},
@@ -449,18 +448,18 @@ window.PORTFOLIO_DATA = {
       year: 2023,
       category: "abstract",
       badge: {
-        pt: "Trabalho de Conclusão de Curso",
-        en: "Undergraduate Thesis (B.Sc.)"
+        pt: "TCC · Graduação",
+        en: "B.Sc. thesis"
       },
       title: "Análise de algoritmo evolutivo para o problema de emparelhamento de cardinalidade máxima",
       authors: [
         { name: "Athos José de Araújo", me: true }
       ],
       venue: {
-        pt: "Bacharelado em Ciência da Computação — Instituto Federal Goiano, Campus Rio Verde · Orientador: Prof. Dr. André da Cunha Ribeiro",
+        pt: "Bacharelado em Ciência da Computação — IF Goiano, Campus Rio Verde · Orientador: Prof. Dr. André da Cunha Ribeiro",
         en: "B.Sc. in Computer Science — IF Goiano, Rio Verde Campus · Advisor: Prof. Dr. André da Cunha Ribeiro"
       },
-      keywords: ["Algoritmo Evolutivo $(1+1)$ EA", "Emparelhamento Máximo", "Blossom de Edmonds"],
+      keywords: ["$(1+1)$-EA", "Emparelhamento máximo", "Blossom de Edmonds"],
       codeUrl: "https://github.com/athosjda/TC-ECMP",
       bibtex: `@mastersthesis{araujo2023tcc,
   type   = {Trabalho de Conclus{\\~a}o de Curso (Gradua{\\c{c}}{\\~a}o em Ci{\\^e}ncia da Computa{\\c{c}}{\\~a}o)},
@@ -476,18 +475,18 @@ window.PORTFOLIO_DATA = {
       year: 2018,
       category: "talk",
       badge: {
-        pt: "Apresentação · Seminário",
-        en: "Talk · Seminar"
+        pt: "Seminário",
+        en: "Seminar"
       },
       title: "Reconhecimento de indivíduos por meio da fala utilizando redes neurais artificiais",
       authors: [
         { name: "Athos José de Araújo", me: true }
       ],
       venue: {
-        pt: "Seminário Acadêmico — Instituto Federal Goiano, Campus Rio Verde",
+        pt: "Seminário Acadêmico — IF Goiano, Campus Rio Verde",
         en: "Academic Seminar — IF Goiano, Rio Verde Campus"
       },
-      keywords: ["Redes Neurais Artificiais", "Reconhecimento de Fala"],
+      keywords: ["Redes neurais artificiais", "Reconhecimento de fala"],
       bibtex: `@misc{araujo2018fala,
   author       = {Ara{\\'u}jo, Athos Jos{\\'e} de},
   title        = {Reconhecimento de indiv{\\'i}duos por meio da fala utilizando redes neurais artificiais},
@@ -500,8 +499,8 @@ window.PORTFOLIO_DATA = {
       year: 2017,
       category: "talk",
       badge: {
-        pt: "Apresentação · Simpósio",
-        en: "Talk · Symposium"
+        pt: "Simpósio",
+        en: "Symposium"
       },
       title: "IF Goiano – Campus Rio Verde na OBI",
       authors: [
@@ -512,9 +511,9 @@ window.PORTFOLIO_DATA = {
       ],
       venue: {
         pt: "II Simpósio de Extensão do Instituto Federal Goiano (Simpex 2017)",
-        en: "2nd Extension Symposium of the Federal Institute of Goiás (Simpex 2017)"
+        en: "2nd Extension Symposium of IF Goiano (Simpex 2017)"
       },
-      keywords: ["OBI", "Extensão", "Ensino de Programação"],
+      keywords: ["OBI", "Extensão", "Ensino de programação"],
       bibtex: `@misc{araujo2017simpex,
   author       = {Ara{\\'u}jo, Athos Jos{\\'e} de and Alves, G. M. and Silva, M. V. R. and Ribeiro, Andr{\\'e} da Cunha},
   title        = {{IF Goiano -- Campus Rio Verde na OBI}},
@@ -529,10 +528,13 @@ window.PORTFOLIO_DATA = {
       category: "software",
       title: "Previsao-Atrasos-Voos",
       period: "2026",
-      badge: "Python · Data Science",
+      badge: {
+        pt: "Python · Ciência de Dados",
+        en: "Python · Data Science"
+      },
       description: {
-        pt: "Projeto de Ciência de Dados voltado à análise exploratória e previsão de atrasos de voos utilizando bases públicas da ANAC.",
-        en: "Data Science pipeline for exploratory analysis and flight delay prediction using public Brazilian civil aviation (ANAC) datasets."
+        pt: "Análise exploratória e modelos para previsão de atrasos de voos com dados públicos da ANAC.",
+        en: "Exploratory analysis and predictive models for flight delays using public ANAC aviation data."
       },
       tags: ["Python", "Jupyter Notebook", "ANAC", "Machine Learning"],
       url: "https://github.com/athosjda/Previsao-Atrasos-Voos"
@@ -541,22 +543,31 @@ window.PORTFOLIO_DATA = {
       category: "software",
       title: "TC-ECMP",
       period: "2023",
-      badge: "Python · Otimização",
+      badge: {
+        pt: "Python · Otimização",
+        en: "Python · Optimization"
+      },
       description: {
-        pt: "Implementação experimental do Trabalho de Conclusão de Curso comparando o algoritmo evolutivo $(1+1)$-EA ao algoritmo Blossom de Edmonds para o problema de emparelhamento de cardinalidade máxima.",
-        en: "Experimental codebase from my B.Sc. thesis comparing the $(1+1)$-EA evolutionary algorithm against Edmonds' Blossom algorithm for Maximum Cardinality Matching."
+        pt: "Código experimental do TCC comparando o algoritmo evolutivo $(1+1)$-EA ao algoritmo Blossom de Edmonds no emparelhamento de cardinalidade máxima.",
+        en: "B.Sc. thesis codebase comparing the $(1+1)$-EA evolutionary algorithm with Edmonds' Blossom algorithm for Maximum Cardinality Matching."
       },
       tags: ["Python", "Graph Matching", "Evolutionary Algorithms", "GPLv3"],
       url: "https://github.com/athosjda/TC-ECMP"
     },
     {
       category: "software",
-      title: "SGD — Visualização de Grafos",
+      title: {
+        pt: "SGD — Visualização de grafos",
+        en: "SGD — Graph visualization"
+      },
       period: "2019",
-      badge: "Web · Grafos",
+      badge: {
+        pt: "Web · Grafos",
+        en: "Web · Graphs"
+      },
       description: {
-        pt: "Aplicação interativa para desenho e visualização de grafos, desenvolvida como apoio ao estudo de algoritmos e propriedades estruturais.",
-        en: "Interactive web application for drawing and visualizing graphs, created to support the study of graph algorithms and structural properties."
+        pt: "Aplicação web para desenhar e visualizar grafos durante o estudo de algoritmos e propriedades estruturais.",
+        en: "Web app for drawing and inspecting graphs while studying graph algorithms and structural properties."
       },
       tags: ["Graph Visualization", "JavaScript", "CSS", "MIT"],
       url: "https://github.com/athosjda/SGD"
@@ -565,10 +576,13 @@ window.PORTFOLIO_DATA = {
       category: "software",
       title: "Estudos-Ciencia-de-Dados-Python",
       period: "2023",
-      badge: "Jupyter · Estatística",
+      badge: {
+        pt: "Jupyter · Estatística",
+        en: "Jupyter · Statistics"
+      },
       description: {
-        pt: "Coleção estruturada de notebooks explorando estatística aplicada, visualização de dados e modelagem analítica em Python.",
-        en: "Structured collection of Jupyter notebooks covering applied statistics, data visualization, and analytical modeling in Python."
+        pt: "Notebooks de estudo sobre estatística aplicada, visualização e análise de dados em Python.",
+        en: "Study notebooks on applied statistics, data visualization, and data analysis in Python."
       },
       tags: ["Python", "Jupyter", "Statistics", "Data Analysis"],
       url: "https://github.com/athosjda/Estudos-Ciencia-de-Dados-Python"
@@ -577,10 +591,13 @@ window.PORTFOLIO_DATA = {
       category: "software",
       title: "Analise-e-Projeto",
       period: "2023",
-      badge: "C · Algoritmos",
+      badge: {
+        pt: "C · Algoritmos",
+        en: "C · Algorithms"
+      },
       description: {
-        pt: "Implementações clássicas e estudos de complexidade assintótica para a disciplina de Análise e Projeto de Algoritmos.",
-        en: "Classic algorithm implementations and asymptotic complexity studies for Algorithm Design and Analysis."
+        pt: "Implementações clássicas e exercícios de complexidade assintótica para a disciplina de Análise e Projeto de Algoritmos.",
+        en: "Classic implementations and asymptotic complexity exercises for Algorithm Design and Analysis."
       },
       tags: ["C", "Algorithms", "Complexity"],
       url: "https://github.com/athosjda/Analise-e-Projeto"
@@ -588,51 +605,51 @@ window.PORTFOLIO_DATA = {
     {
       category: "outreach",
       title: {
-        pt: "Material para Treinamento para a OBI",
-        en: "Training Materials for the Brazilian Informatics Olympiad (OBI)"
+        pt: "Material para treinamento da OBI",
+        en: "Training material for OBI"
       },
       period: "2024 – 2025",
       badge: {
         pt: "Coordenação · Extensão IF Goiano",
-        en: "Coordinator · IF Goiano Outreach"
+        en: "Coordinator · IF Goiano outreach"
       },
       description: {
-        pt: "Coordenação de projeto de extensão com 6 estudantes de graduação para elaboração de material didático, parcerias com escolas de ensino fundamental e aplicação de simulados preparatórios para a OBI.",
-        en: "Coordinated an extension project with 6 undergraduate students developing didactic training guides, school partnerships, and mock exams for elementary students preparing for OBI."
+        pt: "Coordenação de 6 estudantes de graduação na elaboração de apostilas, parcerias com escolas de ensino fundamental e simulados preparatórios para a OBI.",
+        en: "Coordinated 6 undergraduate students producing training guides, school partnerships, and mock exams for elementary students preparing for OBI."
       },
-      tags: ["OBI", "Extensão", "Lógica & Algoritmos"]
+      tags: ["OBI", "Extensão", "Lógica e algoritmos"]
     },
     {
       category: "outreach",
       title: {
-        pt: "Site para Divulgação dos Projetos de Extensão",
-        en: "Web Portal for Computer Science Outreach Projects"
+        pt: "Site dos projetos de extensão",
+        en: "Outreach projects website"
       },
       period: "2024 – 2025",
       badge: {
         pt: "Coordenação · Extensão IF Goiano",
-        en: "Coordinator · IF Goiano Outreach"
+        en: "Coordinator · IF Goiano outreach"
       },
       description: {
-        pt: "Coordenação de equipe de 4 estudantes no desenvolvimento de plataforma digital para dar visibilidade às ações de extensão em Ciência da Computação junto à comunidade externa.",
-        en: "Led a team of 4 undergraduate students building a digital platform to showcase Computer Science extension initiatives to the external community."
+        pt: "Coordenação de 4 estudantes no desenvolvimento de um site para divulgar os projetos de extensão em Ciência da Computação à comunidade externa.",
+        en: "Led 4 undergraduate students building a website to present Computer Science outreach projects to the local community."
       },
-      tags: ["Extensão", "Desenvolvimento Web", "Comunidade"]
+      tags: ["Extensão", "Desenvolvimento web", "IF Goiano"]
     },
     {
       category: "outreach",
       title: {
-        pt: "Treinamento para Maratona de Programação e OBI",
-        en: "Competitive Programming & OBI Training Program"
+        pt: "Treinamento para Maratona e OBI",
+        en: "Programming Marathon and OBI training"
       },
       period: "2014 – 2020",
       badge: {
-        pt: "Ensino & Extensão · IF Goiano / CNPq",
-        en: "Teaching & Outreach · IF Goiano / CNPq"
+        pt: "Ensino e extensão · IF Goiano / CNPq",
+        en: "Teaching and outreach · IF Goiano / CNPq"
       },
       description: {
-        pt: "Atuação contínua como membro dos projetos de ensino e extensão voltados à preparação de estudantes para a OBI e a Maratona de Programação da SBC (2014–2015, 2017–2018 e 2019–2020).",
-        en: "Continuous involvement in teaching and outreach projects preparing students for OBI and the SBC Programming Marathon across multiple cycles (2014–2015, 2017–2018, and 2019–2020)."
+        pt: "Participação nos projetos de ensino e extensão voltados à preparação de estudantes para a OBI e a Maratona de Programação da SBC (2014–2015, 2017–2018 e 2019–2020).",
+        en: "Member of teaching and outreach projects preparing students for OBI and the SBC Programming Marathon across three cycles (2014–2015, 2017–2018, and 2019–2020)."
       },
       tags: ["Maratona SBC", "OBI", "C/C++", "Grafos"]
     }
@@ -645,23 +662,23 @@ window.PORTFOLIO_DATA = {
         en: "Feb 2024 – Feb 2025"
       },
       role: {
-        pt: "Professor Substituto (Dedicação 40h)",
-        en: "Substitute Lecturer (Full-Time, 40h/week)"
+        pt: "Professor substituto (40h)",
+        en: "Substitute lecturer (40h/week)"
       },
       institution: {
-        pt: "Instituto Federal Goiano (IF Goiano) — Campus Iporá, GO",
-        en: "Federal Institute of Goiás (IF Goiano) — Iporá Campus, Brazil"
+        pt: "Instituto Federal Goiano — Campus Iporá, GO",
+        en: "IF Goiano — Iporá Campus, Brazil"
       },
       highlights: {
         pt: [
-          "Docência em cursos superiores nas disciplinas de <strong>Análise e Projeto de Algoritmos</strong>, <strong>Fundamentos de Programação</strong>, <strong>Programação Orientada a Objetos</strong> e <strong>Banco de Dados</strong>.",
-          "Orientação de projetos práticos focados em eficiência de código, complexidade assintótica e modelagem relacional SQL.",
-          "Coordenação de projetos de extensão universitária liderando equipes de graduação em soluções para a comunidade."
+          "Aulas em cursos superiores nas disciplinas de <strong>Análise e Projeto de Algoritmos</strong>, <strong>Fundamentos de Programação</strong>, <strong>Programação Orientada a Objetos</strong> e <strong>Banco de Dados</strong>.",
+          "Orientação de projetos práticos sobre eficiência de código, complexidade assintótica e modelagem relacional em SQL.",
+          "Coordenação de projetos de extensão com equipes de estudantes de graduação."
         ],
         en: [
           "Taught undergraduate courses in <strong>Algorithm Design and Analysis</strong>, <strong>Programming Fundamentals</strong>, <strong>Object-Oriented Programming</strong>, and <strong>Databases</strong>.",
-          "Supervised hands-on projects emphasizing algorithmic efficiency, asymptotic complexity, and relational SQL modeling.",
-          "Coordinated university extension projects leading undergraduate teams delivering community-focused solutions."
+          "Supervised student projects focused on code efficiency, asymptotic complexity, and relational SQL modeling.",
+          "Coordinated outreach projects with teams of undergraduate students."
         ]
       }
     },
@@ -671,19 +688,19 @@ window.PORTFOLIO_DATA = {
         en: "Mar 2019 – Dec 2019"
       },
       role: {
-        pt: "Monitor de Ensino — Teoria dos Grafos (Bolsista)",
-        en: "Undergraduate Teaching Assistant — Graph Theory"
+        pt: "Monitor de ensino — Teoria dos Grafos",
+        en: "Teaching assistant — Graph Theory"
       },
       institution: {
         pt: "Instituto Federal Goiano — Campus Rio Verde, GO",
-        en: "Federal Institute of Goiás — Rio Verde Campus, Brazil"
+        en: "IF Goiano — Rio Verde Campus, Brazil"
       },
       highlights: {
         pt: [
-          "Apoio técnico a estudantes na compreensão de fundamentos de grafos, caminhos mínimos, árvores, coloração e análise de complexidade."
+          "Apoio a estudantes em fundamentos de grafos, caminhos mínimos, árvores, coloração e análise de complexidade."
         ],
         en: [
-          "Mentored undergraduate students on fundamental graph theory concepts, shortest paths, trees, coloring, and complexity analysis."
+          "Assisted students with graph fundamentals, shortest paths, trees, coloring, and complexity analysis."
         ]
       }
     },
@@ -693,19 +710,19 @@ window.PORTFOLIO_DATA = {
         en: "Mar 2018 – Dec 2018"
       },
       role: {
-        pt: "Monitor de Ensino — Algoritmos e Programação (Bolsista)",
-        en: "Undergraduate Teaching Assistant — Algorithms & Programming"
+        pt: "Monitor de ensino — Algoritmos e Programação",
+        en: "Teaching assistant — Algorithms and Programming"
       },
       institution: {
         pt: "Instituto Federal Goiano — Campus Rio Verde, GO",
-        en: "Federal Institute of Goiás — Rio Verde Campus, Brazil"
+        en: "IF Goiano — Rio Verde Campus, Brazil"
       },
       highlights: {
         pt: [
-          "Monitoria em Algoritmos e Estruturas de Dados em C/C++, com revisão e otimização de código para tempo de execução e uso de memória."
+          "Monitoria em Algoritmos e Estruturas de Dados em C/C++, com revisão de código voltada a tempo de execução e uso de memória."
         ],
         en: [
-          "Provided C/C++ tutoring in Algorithms and Data Structures, reviewing and optimizing student code for runtime and memory efficiency."
+          "Tutored Algorithms and Data Structures in C/C++, reviewing student code for runtime and memory usage."
         ]
       }
     },
@@ -715,8 +732,8 @@ window.PORTFOLIO_DATA = {
         en: "2018"
       },
       role: {
-        pt: "Instrutor de Minicurso — Introdução a Competições de Programação",
-        en: "Short Course Instructor — Introduction to Competitive Programming"
+        pt: "Minicurso — Introdução a Competições de Programação",
+        en: "Short course — Introduction to Competitive Programming"
       },
       institution: {
         pt: "ENATI — Encontro Anual de Tecnologia da Informação do Oeste Goiano",
@@ -724,10 +741,10 @@ window.PORTFOLIO_DATA = {
       },
       highlights: {
         pt: [
-          "Minicurso focado em estratégias clássicas de resolução de problemas e técnicas de teoria da computação aplicadas a competições."
+          "Minicurso sobre estratégias clássicas de resolução de problemas e teoria da computação aplicada a competições."
         ],
         en: [
-          "Hands-on workshop on classical problem-solving paradigms and theoretical computer science techniques for programming contests."
+          "Short course on classic problem-solving techniques and theoretical computer science for programming contests."
         ]
       }
     }
@@ -737,21 +754,21 @@ window.PORTFOLIO_DATA = {
     pt: [
       {
         title: "Maratona de Programação da SBC (Etapa Regional)",
-        detail: "5 participações consecutivas: 2016, 2017, 2018, 2019 e 2020 — raciocínio algorítmico, trabalho em equipe e resolução de problemas sob pressão."
+        detail: "Cinco participações seguidas (2016 a 2020), resolvendo problemas algorítmicos em equipe sob tempo limitado."
       },
       {
-        title: "Organização de Evento Científico — I JCTC (2018)",
-        detail: "Membro da comissão organizadora da I Jornada de Ciência e Tecnologia em Computação no IF Goiano – Campus Rio Verde."
+        title: "I JCTC — Comissão organizadora (2018)",
+        detail: "Organização da I Jornada de Ciência e Tecnologia em Computação no IF Goiano – Campus Rio Verde."
       }
     ],
     en: [
       {
         title: "SBC Programming Marathon (ICPC Brazil Regional)",
-        detail: "5 consecutive participations (2016, 2017, 2018, 2019, and 2020) — algorithmic problem solving, teamwork, and performance under time constraints."
+        detail: "Five consecutive regional appearances (2016–2020), solving algorithmic problems in a team under time limits."
       },
       {
-        title: "Event Organization — 1st JCTC (2018)",
-        detail: "Organizing committee member for the 1st Computing Science and Technology Week at IF Goiano – Rio Verde Campus."
+        title: "1st JCTC — Organizing committee (2018)",
+        detail: "Helped organize the 1st Computing Science and Technology Week at IF Goiano – Rio Verde Campus."
       }
     ]
   },
@@ -760,21 +777,21 @@ window.PORTFOLIO_DATA = {
     skillsResearch: {
       pt: [
         "Teoria dos Grafos",
-        "Atribuição de Papéis",
-        "Otimização Combinatória",
+        "Atribuição de papéis",
+        "Otimização combinatória",
         "Pesquisa Operacional",
-        "Análise de Algoritmos",
-        "Complexidade Computacional",
+        "Análise de algoritmos",
+        "Complexidade computacional",
         "Ciência de Dados",
         "Estatística"
       ],
       en: [
         "Graph Theory",
-        "Role Assignment",
-        "Combinatorial Optimization",
+        "Role assignment",
+        "Combinatorial optimization",
         "Operations Research",
-        "Algorithm Analysis",
-        "Computational Complexity",
+        "Algorithm analysis",
+        "Computational complexity",
         "Data Science",
         "Statistics"
       ]
@@ -796,12 +813,12 @@ window.PORTFOLIO_DATA = {
     ],
     languages: {
       pt: [
-        { name: "Português", level: "Nativo (compreende, fala, lê e escreve bem)" },
-        { name: "Inglês", level: "Leitura e escrita acadêmica (intermediário)" }
+        { name: "Português", level: "Nativo" },
+        { name: "Inglês", level: "Leitura e escrita acadêmica" }
       ],
       en: [
         { name: "Portuguese", level: "Native" },
-        { name: "English", level: "Academic reading and writing (intermediate)" }
+        { name: "English", level: "Academic reading and writing" }
       ]
     }
   }

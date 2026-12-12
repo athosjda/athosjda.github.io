@@ -467,27 +467,56 @@
     grid.innerHTML = items
       .map((proj) => {
         const titleText = escapeHtml(t(proj.title));
-        const titleHtml = proj.url
-          ? `<a href="${escapeHtml(proj.url)}" target="_blank" rel="noopener noreferrer">${titleText} ↗</a>`
+        const primaryHref = proj.caseStudyUrl || proj.url;
+        const isExternalTitle = !proj.caseStudyUrl && Boolean(proj.url);
+        const titleHtml = primaryHref
+          ? `<a href="${escapeHtml(primaryHref)}"${isExternalTitle ? ' target="_blank" rel="noopener noreferrer"' : ""}>${titleText}${isExternalTitle ? " ↗" : ""}</a>`
           : titleText;
         const tagsHtml = (proj.tags || [])
           .map((tag) => `<span class="tag-chip">${escapeHtml(tag)}</span>`)
           .join("");
-        const linkBtn = proj.url
-          ? `<a href="${escapeHtml(proj.url)}" target="_blank" rel="noopener noreferrer" class="pub-action-btn">${ICONS.code}<span>${escapeHtml(ui.actions.viewCode)}</span></a>`
+
+        const actionButtons = [];
+        if (proj.caseStudyUrl) {
+          actionButtons.push(
+            `<a href="${escapeHtml(proj.caseStudyUrl)}" class="btn-primary btn-sm"><span>${escapeHtml(ui.actions.viewCaseStudy)}</span><span aria-hidden="true">→</span></a>`
+          );
+        }
+        if (proj.url) {
+          actionButtons.push(
+            `<a href="${escapeHtml(proj.url)}" target="_blank" rel="noopener noreferrer" class="pub-action-btn">${ICONS.code}<span>${escapeHtml(ui.actions.viewCode)}</span></a>`
+          );
+        }
+
+        const metricsList = proj.metrics ? proj.metrics[state.lang] : null;
+        const metricsHtml = metricsList
+          ? `<dl class="project-metrics">${metricsList
+              .map(
+                (m) => `
+              <div class="project-metric">
+                <dt>${escapeHtml(m.label)}</dt>
+                <dd>${escapeHtml(m.value)}</dd>
+              </div>
+            `
+              )
+              .join("")}</dl>`
           : "";
 
+        const cardClass = proj.featured ? "project-card is-featured" : "project-card";
+        const badgeClass = proj.featured ? "project-badge is-highlight" : "project-badge";
+
         return `
-          <article class="project-card">
+          <article class="${cardClass}">
             <div class="project-top">
-              <span class="project-badge">${escapeHtml(t(proj.badge))}</span>
+              <span class="${badgeClass}">${escapeHtml(t(proj.badge))}</span>
               <span class="project-period">${escapeHtml(proj.period)}</span>
             </div>
             <h3 class="project-title">${titleHtml}</h3>
             <p class="project-desc">${escapeHtml(t(proj.description))}</p>
+            ${metricsHtml}
             <div class="project-bottom">
               <div class="tag-row">${tagsHtml}</div>
-              ${linkBtn}
+              <div class="pub-actions">${actionButtons.join("")}</div>
             </div>
           </article>
         `;

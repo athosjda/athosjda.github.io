@@ -55,6 +55,7 @@ window.PORTFOLIO_DATA = {
         printCv: "Imprimir CV",
         viewLattes: "Currículo Lattes",
         viewCode: "Código",
+        viewCaseStudy: "Ler estudo de caso",
         viewPaper: "Anais",
         bibtex: "BibTeX",
         copyBibtex: "Copiar BibTeX",
@@ -126,6 +127,7 @@ window.PORTFOLIO_DATA = {
         printCv: "Print CV",
         viewLattes: "Lattes CV",
         viewCode: "Code",
+        viewCaseStudy: "Read case study",
         viewPaper: "Proceedings",
         bibtex: "BibTeX",
         copyBibtex: "Copy BibTeX",
@@ -548,17 +550,34 @@ window.PORTFOLIO_DATA = {
   projects: [
     {
       category: "software",
-      title: "Previsao-Atrasos-Voos",
+      featured: true,
+      title: {
+        pt: "Previsão de atrasos de voos (ANAC)",
+        en: "Flight delay prediction (ANAC)"
+      },
       period: "2026",
       badge: {
-        pt: "Python · Ciência de Dados",
-        en: "Python · Data Science"
+        pt: "Estudo de caso · Ciência de Dados",
+        en: "Case study · Data Science"
       },
       description: {
-        pt: "Análise exploratória e modelos para previsão de atrasos de voos com dados públicos da ANAC.",
-        en: "Exploratory analysis and predictive models for flight delays using public ANAC aviation data."
+        pt: "Classificação de risco de atraso acima de 15 minutos (padrão D15) em 76.536 voos regulares de passageiros da ANAC, investigando o efeito cascata na malha aérea e o trade-off entre precisão e sensibilidade.",
+        en: "Binary classification of departure delays above 15 minutes (D15 standard) across 76,536 Brazilian passenger flights from ANAC, examining the cascade effect and the precision-recall trade-off."
       },
-      tags: ["Python", "Jupyter Notebook", "ANAC", "Machine Learning"],
+      metrics: {
+        pt: [
+          { value: "76.536", label: "Voos de passageiros" },
+          { value: "0,57", label: "Recall D15 (vs. 0,03 baseline)" },
+          { value: "0,33", label: "F1-Score D15 (vs. 0,06 baseline)" }
+        ],
+        en: [
+          { value: "76,536", label: "Passenger flights" },
+          { value: "0.57", label: "D15 Recall (vs. 0.03 baseline)" },
+          { value: "0.33", label: "D15 F1-Score (vs. 0.06 baseline)" }
+        ]
+      },
+      tags: ["Python", "Scikit-Learn", "Pandas", "ANAC VRA"],
+      caseStudyUrl: "projetos/previsao-atrasos-voos/",
       url: "https://github.com/athosjda/Previsao-Atrasos-Voos"
     },
     {

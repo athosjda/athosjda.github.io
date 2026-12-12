@@ -18,12 +18,17 @@ O layout adota uma abordagem híbrida inspirada no [AcademicPages](https://githu
 
 ```text
 athosjda.github.io/
-├── index.html          # Estrutura semântica da página
+├── index.html          # Estrutura semântica da página inicial
 ├── css/
-│   └── styles.css      # Sistema visual, responsivo, dark mode e @media print
+│   └── styles.css      # Sistema visual, responsivo, dark mode, estudos de caso e @media print
 ├── js/
 │   ├── data.js         # Dados bilíngues (editar aqui para atualizar o site)
 │   └── main.js         # Renderização, filtros, idioma, tema e modal BibTeX
+├── projetos/
+│   └── previsao-atrasos-voos/
+│       ├── index.html      # Estudo de caso dedicado (HTML estático PT + alternância EN)
+│       ├── case-study.js   # Alternância PT/EN, tema sincronizado e KaTeX
+│       └── img/            # Gráficos reais extraídos da EDA
 ├── images/
 │   └── me.jpg          # Foto de perfil (substitua mantendo o nome para atualizar)
 └── assets/

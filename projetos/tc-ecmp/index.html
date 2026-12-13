@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TC-ECMP: (1+1)-EA vs. Blossom de Edmonds — Athos José de Araújo</title>
+  <meta name="description" content="Estudo de caso do TCC em Ciência da Computação (IF Goiano, 2023): análise do algoritmo evolutivo (1+1)-EA comparado ao algoritmo Blossom de Edmonds no emparelhamento de cardinalidade máxima.">
+  <meta name="author" content="Athos José de Araújo">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="TC-ECMP: Análise do algoritmo evolutivo (1+1)-EA no emparelhamento máximo">
+  <meta property="og:description" content="Comparação empírica e assintótica entre (1+1)-EA O(nm) e Blossom de Edmonds O(n²m) em grafos esparsos e densos de até 1.500 vértices.">
+  <meta property="og:url" content="https://athosjda.github.io/projetos/tc-ecmp/">
+
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('athos_theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skip">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../../" class="brand" aria-label="Athos José de Araújo">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="24" height="24" fill="none">
+            <path d="M5 21 L11 8 L17 20 L23 7" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="5" cy="21" r="2.7" fill="currentColor"/>
+            <circle cx="11" cy="8" r="2.7" fill="var(--accent)"/>
+            <circle cx="17" cy="20" r="2.7" fill="var(--highlight-text)"/>
+            <circle cx="23" cy="7" r="2.7" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-name">Athos José</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Seções do estudo de caso">
+        <a href="#problema" class="nav-link" data-i18n="navProblem">Problema</a>
+        <a href="#graficos" class="nav-link" data-i18n="navCharts">Descobertas</a>
+        <a href="#resultados" class="nav-link" data-i18n="navResults">Resultados</a>
+        <a href="#decisoes" class="nav-link" data-i18n="navDecisions">Conclusões</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Idioma">
+          <button type="button" class="lang-btn active" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Alternar tema" title="Alternar tema">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="case-shell" id="main-content">
+    <a href="../../#projects" class="case-back" data-i18n="backLink">← Voltar aos projetos</a>
+
+    <!-- Hero / Executive Header -->
+    <header class="case-hero">
+      <div class="case-eyebrow-row">
+        <span class="project-badge is-highlight" data-i18n="badge">Estudo de caso · TCC · Otimização Combinatória</span>
+        <span class="case-eyebrow" data-i18n="meta">IF Goiano (2023) · Python · Orient. Prof. Dr. André da Cunha Ribeiro</span>
+      </div>
+
+      <h1 class="case-title" id="case-title">Análise do algoritmo evolutivo $(1+1)$-EA no emparelhamento de cardinalidade máxima</h1>
+      <p class="case-lead" id="case-lead">Avaliação empírica e assintótica da meta-heurística $(1+1)$-EA ($O(nm)$) frente ao algoritmo exato Blossom de Edmonds ($O(n^2m)$) em grafos esparsos e densos de até 1.500 vértices</p>
+
+      <div class="case-actions">
+        <a href="https://repositorio.ifgoiano.edu.br/items/3c848554-f7e9-4d29-aeb7-1397cb8131fb" target="_blank" rel="noopener noreferrer" class="btn-primary">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+          <span data-i18n="thesisBtn">Ler monografia (IF Goiano) ↗</span>
+        </a>
+        <a href="https://github.com/athosjda/TC-ECMP" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+          </svg>
+          <span data-i18n="repoBtn">Ver código no GitHub ↗</span>
+        </a>
+        <a href="../../#projects" class="btn-ghost" data-i18n="allProjectsBtn">Todos os projetos</a>
+      </div>
+
+      <dl class="case-stats">
+        <div class="case-stat">
+          <dt data-i18n="stat1Label">Execuções experimentais (6 grafos × 10 rodadas)</dt>
+          <dd data-i18n="stat1Val">60</dd>
+        </div>
+        <div class="case-stat">
+          <dt data-i18n="stat2Label">Melhor aproximação média em grafos densos (n = 1.500)</dt>
+          <dd data-i18n="stat2Val">96,6%</dd>
+        </div>
+        <div class="case-stat">
+          <dt data-i18n="stat3Label">Aproximação média em grafos esparsos</dt>
+          <dd data-i18n="stat3Val">90,8%</dd>
+        </div>
+        <div class="case-stat">
+          <dt data-i18n="stat4Label">Complexidade do (1+1)-EA vs. O(n²m) do Blossom</dt>
+          <dd data-i18n="stat4Val">O(nm)</dd>
+        </div>
+      </dl>
+    </header>
+
+    <!-- 1. Problema e formulação evolutiva -->
+    <section class="case-section" id="problema" aria-labelledby="h-problema">
+      <div class="section-header">
+        <h2 id="h-problema" class="section-title" data-i18n="sec1Title">Problema e formulação</h2>
+        <p class="section-subtitle" data-i18n="sec1Sub">Emparelhamento de cardinalidade máxima e por que testar um algoritmo evolutivo em um problema polinomial</p>
+      </div>
+
+      <div class="case-prose" id="sec1-body">
+        <p>Dado um grafo simples $G = (V, E)$ com $n = |V|$ vértices e $m = |E|$ arestas, o <strong>problema de emparelhamento de cardinalidade máxima</strong> busca um subconjunto $M \subseteq E$ de arestas duas a duas não adjacentes que maximize $|M|$. Trata-se de um problema clássico em $\mathrm{P}$, resolvido de forma exata em grafos gerais pelo <strong>algoritmo Blossom de Edmonds</strong> com base no Teorema de Berge (caminhos $M$-aumentantes).</p>
+        <p>O trabalho teve caráter investigativo, dialogando com a análise teórica de Giel e Wegener (2003): em vez de propor um substituto para métodos exatos, o objetivo foi medir empiricamente o comportamento do <strong>$(1+1)$-EA</strong> — a forma mais simples de algoritmo evolutivo — observando sua taxa de aproximação, estabilidade estatística, custo computacional e tendência a estagnar em ótimos locais.</p>
+        <p>Para comparação controlada em Python (Intel Core i5-3470, Linux Mint 19.1), ambos os métodos foram avaliados em 6 grafos conexos gerados aleatoriamente com emparelhamento perfeito ($|M^*| = n/2$): 3 esparsos e 3 densos, com $n \in \{500, 1000, 1500\}$, executando o algoritmo evolutivo 10 vezes por instância.</p>
+      </div>
+
+      <div class="case-note" id="sec1-note">
+        <strong>Formulação do $(1+1)$-EA implementado:</strong> cada candidato é um vetor binário $x \in \{0, 1\}^m$ (1 bit por aresta). A inicialização constrói um emparelhamento válido sem colisões em $O(m)$ via vetor indexado de vértices saturados. A cada geração, cada bit sofre <em>flip</em> independente com probabilidade $p_m = 1/m$ (garantindo ao menos 1 alteração). A função de avaliação retorna $f(x) = |M|$ se o número de vértices com colisão for $c = 0$, ou $f(x) = -c$ caso contrário. Com parada em $20n$ gerações, a complexidade total resulta em $O(m + n(m + m)) = O(nm)$.
+      </div>
+    </section>
+
+    <!-- 2. Principais descobertas experimentais (2 gráficos SVG reais) -->
+    <section class="case-section" id="graficos" aria-labelledby="h-graficos">
+      <div class="section-header">
+        <h2 id="h-graficos" class="section-title" data-i18n="sec2Title">Principais descobertas experimentais</h2>
+        <p class="section-subtitle" data-i18n="sec2Sub">Aproximação em relação ao ótimo exato e comportamento do tempo de execução</p>
+      </div>
+
+      <div class="case-figures">
+        <!-- Fig 1: Approximation Rate -->
+        <figure class="case-figure">
+          <div class="graph-figure-head">
+            <span class="graph-figure-eyebrow" data-i18n="fig1Eyebrow">Fig. 1 · Aproximação média do (1+1)-EA (Tabelas 1 e 2)</span>
+            <div class="graph-legend">
+              <span class="legend-item"><span class="legend-dot" style="background: var(--border-strong);"></span><span data-i18n="legSparse">Esparsos</span></span>
+              <span class="legend-item"><span class="legend-dot role-2"></span><span data-i18n="legDense">Densos</span></span>
+              <span class="legend-item"><span class="legend-dot role-1"></span><span data-i18n="legOpt">Ótimo exato (100%)</span></span>
+            </div>
+          </div>
+
+          <svg class="case-svg-chart" viewBox="0 0 680 264" role="img" aria-label="Gráfico de barras comparando a taxa de aproximação do algoritmo evolutivo em grafos esparsos e densos de 500, 1000 e 1500 vértices">
+            <!-- Gridlines (0% to 100%: y=224 is 0%, y=54 is 100%, scale 1.7px/%) -->
+            <g stroke="var(--border)" stroke-width="1">
+              <line x1="56" y1="224" x2="648" y2="224"/>
+              <line x1="56" y1="181.5" x2="648" y2="181.5" stroke-dasharray="3 3" opacity="0.7"/>
+              <line x1="56" y1="139" x2="648" y2="139" stroke-dasharray="3 3" opacity="0.7"/>
+              <line x1="56" y1="96.5" x2="648" y2="96.5" stroke-dasharray="3 3" opacity="0.7"/>
+            </g>
+            <!-- 100% Optimal reference line -->
+            <line x1="56" y1="54" x2="648" y2="54" stroke="var(--highlight-text)" stroke-width="1.5" stroke-dasharray="6 4"/>
+            <text x="644" y="42" text-anchor="end" class="chart-ref-label" data-i18n="svgOptLine">Blossom · 100% (ótimo exato)</text>
+
+            <!-- Y axis labels -->
+            <g class="chart-axis-label" text-anchor="end">
+              <text x="48" y="228">0%</text>
+              <text x="48" y="185">25%</text>
+              <text x="48" y="143">50%</text>
+              <text x="48" y="100">75%</text>
+              <text x="48" y="58">100%</text>
+            </g>
+
+            <!-- Group 1: n = 500 (Sparse 91.6%, Dense 95.4%) -->
+            <rect x="112" y="68.3" width="52" height="155.7" rx="4" fill="var(--border-strong)"/>
+            <text x="138" y="86" text-anchor="middle" class="chart-value-label">91.6%</text>
+            <rect x="172" y="61.8" width="52" height="162.2" rx="4" fill="var(--accent)"/>
+            <text x="198" y="80" text-anchor="middle" class="chart-value-label is-on-accent">95.4%</text>
+            <text x="168" y="244" text-anchor="middle" class="chart-axis-label">n = 500</text>
+
+            <!-- Group 2: n = 1000 (Sparse 90.2%, Dense 96.1%) -->
+            <rect x="300" y="70.7" width="52" height="153.3" rx="4" fill="var(--border-strong)"/>
+            <text x="326" y="88" text-anchor="middle" class="chart-value-label">90.2%</text>
+            <rect x="360" y="60.6" width="52" height="163.4" rx="4" fill="var(--accent)"/>
+            <text x="386" y="78" text-anchor="middle" class="chart-value-label is-on-accent">96.1%</text>
+            <text x="356" y="244" text-anchor="middle" class="chart-axis-label">n = 1.000</text>
+
+            <!-- Group 3: n = 1500 (Sparse 90.7%, Dense 96.6%) -->
+            <rect x="488" y="69.8" width="52" height="154.2" rx="4" fill="var(--border-strong)"/>
+            <text x="514" y="87" text-anchor="middle" class="chart-value-label">90.7%</text>
+            <rect x="548" y="59.8" width="52" height="164.2" rx="4" fill="var(--accent)"/>
+            <text x="574" y="78" text-anchor="middle" class="chart-value-label is-on-accent">96.6%</text>
+            <text x="544" y="244" text-anchor="middle" class="chart-axis-label">n = 1.500</text>
+          </svg>
+
+          <figcaption id="fig1-caption">
+            <strong>Grafos densos aproximam melhor, mas o ótimo nunca é atingido.</strong> Em grafos densos, o $(1+1)$-EA alcançou de 95,4% a 96,6% do emparelhamento perfeito, contra 90,2% a 91,6% nos esparsos — porém nenhuma das 60 execuções atingiu 100%.
+          </figcaption>
+        </figure>
+
+        <!-- Fig 2: Execution Time Small Multiples -->
+        <figure class="case-figure">
+          <div class="graph-figure-head">
+            <span class="graph-figure-eyebrow" data-i18n="fig2Eyebrow">Fig. 2 · Tempo médio de execução em segundos (escala linear por densidade)</span>
+            <div class="graph-legend">
+              <span class="legend-item"><span class="legend-dot role-2"></span><span>(1+1)-EA · O(nm)</span></span>
+              <span class="legend-item"><span class="legend-dot" style="background: var(--border-strong);"></span><span>Blossom · O(n²m)</span></span>
+            </div>
+          </div>
+
+          <svg class="case-svg-chart" viewBox="0 0 680 260" role="img" aria-label="Gráfico comparando o tempo de execução em segundos do algoritmo evolutivo e do algoritmo Blossom em grafos esparsos e densos">
+            <!-- Left Panel: Sparse (0 to 50s, bottom y=212, top y=52 -> 3.2px/s) -->
+            <text x="184" y="26" text-anchor="middle" class="chart-title-label" data-i18n="svgSparseTitle">Grafos esparsos (0 – 50 s)</text>
+            <g stroke="var(--border)" stroke-width="1">
+              <line x1="48" y1="212" x2="320" y2="212"/>
+              <line x1="48" y1="132" x2="320" y2="132" stroke-dasharray="3 3" opacity="0.7"/>
+              <line x1="48" y1="52" x2="320" y2="52" stroke-dasharray="3 3" opacity="0.7"/>
+            </g>
+            <g class="chart-axis-label" text-anchor="end">
+              <text x="42" y="216">0s</text>
+              <text x="42" y="136">25s</text>
+              <text x="42" y="56">50s</text>
+            </g>
+            <!-- Sparse n=500: 4.63 vs 4.33 -->
+            <rect x="66" y="197.2" width="26" height="14.8" rx="3" fill="var(--accent)"/>
+            <text x="79" y="191" text-anchor="middle" class="chart-value-label">4.6</text>
+            <rect x="96" y="198.1" width="26" height="13.9" rx="3" fill="var(--border-strong)"/>
+            <text x="109" y="192" text-anchor="middle" class="chart-value-label">4.3</text>
+            <text x="94" y="232" text-anchor="middle" class="chart-axis-label">500</text>
+            <!-- Sparse n=1000: 19.05 vs 19.30 -->
+            <rect x="156" y="151.0" width="26" height="61.0" rx="3" fill="var(--accent)"/>
+            <text x="169" y="145" text-anchor="middle" class="chart-value-label">19.0</text>
+            <rect x="186" y="150.2" width="26" height="61.8" rx="3" fill="var(--border-strong)"/>
+            <text x="199" y="144" text-anchor="middle" class="chart-value-label">19.3</text>
+            <text x="184" y="232" text-anchor="middle" class="chart-axis-label">1.000</text>
+            <!-- Sparse n=1500: 42.66 vs 47.59 -->
+            <rect x="246" y="75.5" width="26" height="136.5" rx="3" fill="var(--accent)"/>
+            <text x="259" y="69" text-anchor="middle" class="chart-value-label">42.7</text>
+            <rect x="276" y="59.7" width="26" height="152.3" rx="3" fill="var(--border-strong)"/>
+            <text x="289" y="53" text-anchor="middle" class="chart-value-label">47.6</text>
+            <text x="274" y="232" text-anchor="middle" class="chart-axis-label">1.500</text>
+
+            <!-- Divider -->
+            <line x1="344" y1="22" x2="344" y2="240" stroke="var(--border)" stroke-width="1"/>
+
+            <!-- Right Panel: Dense (0 to 1500s, bottom y=212, top y=52 -> 0.10667px/s) -->
+            <text x="524" y="26" text-anchor="middle" class="chart-title-label" data-i18n="svgDenseTitle">Grafos densos (0 – 1.500 s)</text>
+            <g stroke="var(--border)" stroke-width="1">
+              <line x1="396" y1="212" x2="656" y2="212"/>
+              <line x1="396" y1="132" x2="656" y2="132" stroke-dasharray="3 3" opacity="0.7"/>
+              <line x1="396" y1="52" x2="656" y2="52" stroke-dasharray="3 3" opacity="0.7"/>
+            </g>
+            <g class="chart-axis-label" text-anchor="end">
+              <text x="390" y="216">0s</text>
+              <text x="390" y="136">750s</text>
+              <text x="390" y="56">1500s</text>
+            </g>
+            <!-- Dense n=500: 21.21 vs 31.07 -->
+            <rect x="414" y="208" width="26" height="4" rx="2" fill="var(--accent)"/>
+            <text x="427" y="202" text-anchor="middle" class="chart-value-label">21</text>
+            <rect x="444" y="207" width="26" height="5" rx="2" fill="var(--border-strong)"/>
+            <text x="457" y="201" text-anchor="middle" class="chart-value-label">31</text>
+            <text x="442" y="232" text-anchor="middle" class="chart-axis-label">500</text>
+            <!-- Dense n=1000: 281.72 vs 396.37 -->
+            <rect x="500" y="181.9" width="26" height="30.1" rx="3" fill="var(--accent)"/>
+            <text x="513" y="175" text-anchor="middle" class="chart-value-label">282</text>
+            <rect x="530" y="169.7" width="26" height="42.3" rx="3" fill="var(--border-strong)"/>
+            <text x="543" y="163" text-anchor="middle" class="chart-value-label">396</text>
+            <text x="528" y="232" text-anchor="middle" class="chart-axis-label">1.000</text>
+            <!-- Dense n=1500: 1300.90 vs 1427.41 -->
+            <rect x="586" y="73.2" width="26" height="138.8" rx="3" fill="var(--accent)"/>
+            <text x="599" y="67" text-anchor="middle" class="chart-value-label">1301</text>
+            <rect x="616" y="59.7" width="26" height="152.3" rx="3" fill="var(--border-strong)"/>
+            <text x="629" y="53" text-anchor="middle" class="chart-value-label">1427</text>
+            <text x="614" y="232" text-anchor="middle" class="chart-axis-label">1.500</text>
+          </svg>
+
+          <figcaption id="fig2-caption">
+            <strong>Vantagem de tempo sobre a implementação $O(n^2m)$, mas ainda inferior aos melhores exatos.</strong> O $(1+1)$-EA ($O(nm)$) reduziu o tempo médio em até 32% frente ao Blossom de Szwarcfiter (2018) nos grafos densos de 500 e 1.000 vértices, porém algoritmos exatos como Micali e Vazirani (1980) resolvem o problema em $O(\sqrt{n}\,m)$.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 3. Resultados completos (Tabelas 1 e 2 da monografia) -->
+    <section class="case-section" id="resultados" aria-labelledby="h-resultados">
+      <div class="section-header">
+        <h2 id="h-resultados" class="section-title" data-i18n="sec3Title">Resultados comparativos</h2>
+        <p class="section-subtitle" data-i18n="sec3Sub">Quartis (10 execuções), desvio padrão, taxa de aproximação e tempo médio — Tabelas 1 e 2 da monografia</p>
+      </div>
+
+      <div class="metrics-table-wrap">
+        <table class="metrics-table" aria-labelledby="h-resultados">
+          <thead>
+            <tr>
+              <th data-i18n="thGraph">Grafo ($n$)</th>
+              <th class="num" data-i18n="thQuartiles">Q1 / Med / Q3</th>
+              <th class="num" data-i18n="thMax">Máx.</th>
+              <th class="num" data-i18n="thApprox">Aprox.</th>
+              <th class="num" data-i18n="thStd">Desvio</th>
+              <th class="num" data-i18n="thTimeEa">EA (s)</th>
+              <th class="num" data-i18n="thOpt">Ótimo</th>
+              <th class="num" data-i18n="thTimeBl">Blossom (s)</th>
+            </tr>
+          </thead>
+          <tbody id="metrics-tbody">
+            <tr class="table-group-row">
+              <td colspan="8">Tabela 1 — Grafos esparsos (10 execuções por instância)</td>
+            </tr>
+            <tr>
+              <td>500 vértices</td>
+              <td class="num">227 / 229 / 231</td>
+              <td class="num">233</td>
+              <td class="num">91.6%</td>
+              <td class="num">2.5</td>
+              <td class="num">4.63</td>
+              <td class="num">250</td>
+              <td class="num">4.33</td>
+            </tr>
+            <tr>
+              <td>1.000 vértices</td>
+              <td class="num">450 / 452 / 453</td>
+              <td class="num">455</td>
+              <td class="num">90.2%</td>
+              <td class="num">2.4</td>
+              <td class="num">19.05</td>
+              <td class="num">500</td>
+              <td class="num">19.30</td>
+            </tr>
+            <tr>
+              <td>1.500 vértices</td>
+              <td class="num">676 / 679 / 684</td>
+              <td class="num">686</td>
+              <td class="num">90.7%</td>
+              <td class="num">3.9</td>
+              <td class="num">42.66</td>
+              <td class="num">750</td>
+              <td class="num">47.59</td>
+            </tr>
+            <tr class="table-group-row">
+              <td colspan="8">Tabela 2 — Grafos densos (10 execuções por instância)</td>
+            </tr>
+            <tr>
+              <td>500 vértices</td>
+              <td class="num">238 / 238 / 240</td>
+              <td class="num">243</td>
+              <td class="num">95.4%</td>
+              <td class="num">2.4</td>
+              <td class="num">21.21</td>
+              <td class="num">250</td>
+              <td class="num">31.07</td>
+            </tr>
+            <tr>
+              <td>1.000 vértices</td>
+              <td class="num">480 / 480 / 482</td>
+              <td class="num">484</td>
+              <td class="num">96.1%</td>
+              <td class="num">1.9</td>
+              <td class="num">281.72</td>
+              <td class="num">500</td>
+              <td class="num">396.37</td>
+            </tr>
+            <tr class="is-selected">
+              <td>1.500 vértices <span class="model-tag">Maior aprox.</span></td>
+              <td class="num">722 / 723 / 727</td>
+              <td class="num">733</td>
+              <td class="num">96.6%</td>
+              <td class="num">4.1</td>
+              <td class="num">1300.90</td>
+              <td class="num">750</td>
+              <td class="num">1427.41</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="case-prose" id="sec3-takeaway">
+        <p>Os quartis e desvios padrão ($\sigma$ entre 1,9 e 4,1) mostram <strong>alta consistência entre execuções</strong>: no Apêndice A da monografia, as curvas de pior, mediana e melhor execução caminham muito próximas e entram em platô antes de $10n$ gerações.</p>
+        <p>Por outro lado, exigir convergência até o ótimo exato revelou-se inviável na prática: em testes preliminares com critério de parada no emparelhamento máximo, uma única instância executou por <strong>mais de 3 horas</strong> sem alcançar $|M^*|$, evidenciando a dificuldade de escapar de ótimos locais usando apenas mutação uniforme bit a bit.</p>
+      </div>
+    </section>
+
+    <!-- 4. Decisões técnicas, conclusões e trabalhos futuros -->
+    <section class="case-section" id="decisoes" aria-labelledby="h-decisoes">
+      <div class="section-header">
+        <h2 id="h-decisoes" class="section-title" data-i18n="sec4Title">Decisões técnicas e conclusões</h2>
+        <p class="section-subtitle" data-i18n="sec4Sub">Escolhas de implementação, avaliação crítica dos resultados e desdobramentos</p>
+      </div>
+
+      <div class="case-two-col">
+        <div class="case-card">
+          <h3 data-i18n="decTitle">Decisões técnicas</h3>
+          <ul class="case-list" id="decisions-list">
+            <li><strong>Inicialização viável em $O(m)$:</strong> em contraste com Giel e Wegener (2003), que partem de vetores puramente aleatórios e acumulam muitas colisões, a inicialização seleciona apenas arestas com vértices livres usando lista indexada em $O(1)$.</li>
+            <li><strong>Penalização negativa de colisões:</strong> a função objetivo $f(x)$ descarta rapidamente mutações inválidas retornando $-c$ quando $c > 0$ vértices ficam saturados por duas ou mais arestas.</li>
+            <li><strong>Parada orientada por convergência:</strong> fixar o limite em $20n$ gerações permitiu comparar tempo e qualidade de forma reprodutível após observar estagnação sistemática a partir de $10n$.</li>
+            <li><strong>Baseline exato implementado do zero:</strong> implementação completa do algoritmo de emparelhamento geral (Szwarcfiter, 2018) na mesma linguagem e estrutura de grafo por lista de adjacência.</li>
+          </ul>
+        </div>
+
+        <div class="case-card">
+          <h3 data-i18n="nextTitle">Conclusão crítica e trabalhos futuros</h3>
+          <ul class="case-list" id="next-list">
+            <li><strong>Quando não usar meta-heurística:</strong> como o emparelhamento máximo está em $\mathrm{P}$ e possui algoritmo exato $O(\sqrt{n}\,m)$ (Micali e Vazirani, 1980), não há justificativa prática para substituí-lo por um $(1+1)$-EA aproximado.</li>
+            <li><strong>Métodos híbridos (<em>warm start</em>):</strong> usar o evolutivo para atingir rapidamente ~95% de aproximação e iniciar um método exato por caminhos aumentantes a partir do platô encontrado.</li>
+            <li><strong>Mutação estruturada:</strong> substituir <em>bit-flips</em> independentes por operadores inspirados em caminhos alternantes para vencer ótimos locais onde o salto exige múltiplas arestas simultâneas.</li>
+            <li><strong>Transferência para problemas NP-completos:</strong> adaptar a mesma arquitetura binária com verificação de conflitos em $O(1)$ ao problema do <strong>Conjunto Independente Máximo</strong>, onde não há algoritmo polinomial exato conhecido.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer class="case-footer-nav">
+      <a href="../../#projects" class="case-back" data-i18n="backLinkBottom">← Voltar aos projetos</a>
+      <div class="pub-actions">
+        <a href="https://repositorio.ifgoiano.edu.br/items/3c848554-f7e9-4d29-aeb7-1397cb8131fb" target="_blank" rel="noopener noreferrer" class="pub-action-btn">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+          <span data-i18n="footerThesis">Monografia (IF Goiano) ↗</span>
+        </a>
+        <a href="https://github.com/athosjda/TC-ECMP" target="_blank" rel="noopener noreferrer" class="pub-action-btn">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+          </svg>
+          <span data-i18n="footerRepo">GitHub · TC-ECMP ↗</span>
+        </a>
+      </div>
+    </footer>
+  </main>
+
+  <script defer src="case-study.js"></script>
+</body>
+</html>

@@ -25,10 +25,13 @@ athosjda.github.io/
 │   ├── data.js         # Dados bilíngues (editar aqui para atualizar o site)
 │   └── main.js         # Renderização, filtros, idioma, tema e modal BibTeX
 ├── projetos/
-│   └── previsao-atrasos-voos/
-│       ├── index.html      # Estudo de caso dedicado (HTML estático PT + alternância EN)
-│       ├── case-study.js   # Alternância PT/EN, tema sincronizado e KaTeX
-│       └── img/            # Gráficos reais extraídos da EDA
+│   ├── previsao-atrasos-voos/
+│   │   ├── index.html      # Estudo de caso D15 (ANAC) — HTML estático PT + EN
+│   │   ├── case-study.js   # Alternância PT/EN, tema sincronizado e KaTeX
+│   │   └── img/            # Gráficos reais extraídos da EDA
+│   └── tc-ecmp/
+│       ├── index.html      # Estudo de caso do TCC ((1+1)-EA vs. Blossom)
+│       └── case-study.js   # Alternância PT/EN, tema sincronizado e KaTeX
 ├── images/
 │   └── me.jpg          # Foto de perfil (substitua mantendo o nome para atualizar)
 └── assets/

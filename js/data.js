@@ -484,6 +484,7 @@ window.PORTFOLIO_DATA = {
         en: "B.Sc. in Computer Science — IF Goiano, Rio Verde Campus · Advisor: Prof. Dr. André da Cunha Ribeiro"
       },
       keywords: ["$(1+1)$-EA", "Emparelhamento máximo", "Blossom de Edmonds"],
+      url: "https://repositorio.ifgoiano.edu.br/items/3c848554-f7e9-4d29-aeb7-1397cb8131fb",
       codeUrl: "https://github.com/athosjda/TC-ECMP",
       bibtex: `@mastersthesis{araujo2023tcc,
   type   = {Trabalho de Conclus{\\~a}o de Curso (Gradua{\\c{c}}{\\~a}o em Ci{\\^e}ncia da Computa{\\c{c}}{\\~a}o)},
@@ -491,7 +492,8 @@ window.PORTFOLIO_DATA = {
   title  = {An{\\'a}lise de algoritmo evolutivo para o problema de emparelhamento de cardinalidade m{\\'a}xima},
   school = {Instituto Federal Goiano -- C{\\^a}mpus Rio Verde},
   year   = {2023},
-  note   = {Orientador: Andr{\\'e} da Cunha Ribeiro}
+  note   = {Orientador: Andr{\\'e} da Cunha Ribeiro},
+  url    = {https://repositorio.ifgoiano.edu.br/items/3c848554-f7e9-4d29-aeb7-1397cb8131fb}
 }`
     },
     {
@@ -582,17 +584,34 @@ window.PORTFOLIO_DATA = {
     },
     {
       category: "software",
-      title: "TC-ECMP",
+      featured: true,
+      title: {
+        pt: "TC-ECMP — Algoritmo evolutivo $(1+1)$-EA vs. Blossom de Edmonds",
+        en: "TC-ECMP — $(1+1)$-EA vs. Edmonds' Blossom algorithm"
+      },
       period: "2023",
       badge: {
-        pt: "Python · Otimização",
-        en: "Python · Optimization"
+        pt: "Estudo de caso · TCC · Grafos",
+        en: "Case study · B.Sc. Thesis · Graphs"
       },
       description: {
-        pt: "Código experimental do TCC comparando o algoritmo evolutivo $(1+1)$-EA ao algoritmo Blossom de Edmonds no emparelhamento de cardinalidade máxima.",
-        en: "B.Sc. thesis codebase comparing the $(1+1)$-EA evolutionary algorithm with Edmonds' Blossom algorithm for Maximum Cardinality Matching."
+        pt: "Análise empírica e assintótica do algoritmo evolutivo $(1+1)$-EA ($O(nm)$) comparado ao algoritmo exato Blossom de Edmonds ($O(n^2m)$) no problema de emparelhamento de cardinalidade máxima em grafos de até 1.500 vértices.",
+        en: "Empirical and asymptotic evaluation of the $(1+1)$-EA ($O(nm)$) against Edmonds' exact Blossom algorithm ($O(n^2m)$) for Maximum Cardinality Matching on sparse and dense graphs up to 1,500 vertices."
       },
-      tags: ["Python", "Graph Matching", "Evolutionary Algorithms", "GPLv3"],
+      metrics: {
+        pt: [
+          { value: "96,6%", label: "Aproximação máx. (grafos densos)" },
+          { value: "90,8%", label: "Aproximação média (grafos esparsos)" },
+          { value: "60", label: "Execuções (6 grafos × 10 rodadas)" }
+        ],
+        en: [
+          { value: "96.6%", label: "Peak approx. (dense graphs)" },
+          { value: "90.8%", label: "Mean approx. (sparse graphs)" },
+          { value: "60", label: "Runs (6 graphs × 10 trials)" }
+        ]
+      },
+      tags: ["Python", "Teoria dos Grafos", "$(1+1)$-EA", "Blossom"],
+      caseStudyUrl: "projetos/tc-ecmp/",
       url: "https://github.com/athosjda/TC-ECMP"
     },
     {

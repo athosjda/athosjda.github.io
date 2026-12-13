@@ -40,7 +40,7 @@
 
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
+<body data-page="home" data-base="">
   <a href="#main-content" class="skip-link" id="skip-link">Ir para o conteúdo</a>
 
   <!-- Top Navigation Bar (Hugo Blox style) -->
@@ -62,8 +62,8 @@
       <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
         <a href="#about" class="nav-link active" data-nav="about">Sobre</a>
         <a href="#research" class="nav-link" data-nav="research">Pesquisa</a>
-        <a href="#publications" class="nav-link" data-nav="publications">Publicações</a>
-        <a href="#projects" class="nav-link" data-nav="projects">Projetos</a>
+        <a href="publicacoes/" class="nav-link" data-nav="publications">Publicações</a>
+        <a href="projetos/" class="nav-link" data-nav="projects">Projetos</a>
         <a href="#teaching" class="nav-link" data-nav="teaching">Ensino</a>
         <a href="#cv" class="nav-link" data-nav="cv">Currículo</a>
       </nav>
@@ -229,31 +229,10 @@
           <ol class="research-lines" id="research-pillars"></ol>
           <figure class="graph-figure" id="role-graph-figure"></figure>
         </div>
+        <div class="research-links-bar" id="research-links"></div>
       </section>
 
-      <!-- Section 3: Publications -->
-      <section class="content-section" id="publications" aria-labelledby="heading-publications">
-        <div class="section-header">
-          <h2 id="heading-publications" class="section-title">Publicações</h2>
-          <p class="section-subtitle" id="subtitle-publications"></p>
-        </div>
-
-        <div class="filter-bar" id="pub-filters" role="tablist" aria-label="Filtrar publicações"></div>
-        <div class="publications-list" id="publications-list"></div>
-      </section>
-
-      <!-- Section 4: Projects (Software & Outreach) -->
-      <section class="content-section" id="projects" aria-labelledby="heading-projects">
-        <div class="section-header">
-          <h2 id="heading-projects" class="section-title">Projetos</h2>
-          <p class="section-subtitle" id="subtitle-projects"></p>
-        </div>
-
-        <div class="filter-bar" id="proj-filters" role="tablist" aria-label="Filtrar projetos"></div>
-        <div class="projects-grid" id="projects-grid"></div>
-      </section>
-
-      <!-- Section 5: Teaching, Mentorship & Competitive Programming -->
+      <!-- Section 3: Teaching, Mentorship & Competitive Programming -->
       <section class="content-section" id="teaching" aria-labelledby="heading-teaching">
         <div class="section-header">
           <h2 id="heading-teaching" class="section-title">Ensino</h2>
@@ -289,26 +268,6 @@
         </p>
       </footer>
     </main>
-  </div>
-
-  <!-- BibTeX Citation Modal -->
-  <div class="modal-backdrop" id="bibtex-modal" role="dialog" aria-modal="true" aria-labelledby="bibtex-modal-title" hidden>
-    <div class="modal-panel">
-      <div class="modal-header">
-        <h3 id="bibtex-modal-title" class="modal-title">BibTeX</h3>
-        <button type="button" class="icon-btn" id="bibtex-close" aria-label="Fechar">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
-        </button>
-      </div>
-      <pre class="bibtex-code"><code id="bibtex-content"></code></pre>
-      <div class="modal-footer">
-        <button type="button" class="btn-primary" id="bibtex-copy">Copiar BibTeX</button>
-        <button type="button" class="btn-ghost" id="bibtex-dismiss">Fechar</button>
-      </div>
-    </div>
   </div>
 
   <!-- Toast feedback -->

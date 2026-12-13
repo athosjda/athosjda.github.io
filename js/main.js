@@ -42,10 +42,13 @@
     code: `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>`
   };
 
+  const pageType = (document.body && document.body.dataset.page) || "home";
+  const basePath = (document.body && document.body.dataset.base) || "";
+
   function renderUI() {
     const ui = data.ui[state.lang];
     document.documentElement.lang = state.lang === "pt" ? "pt-BR" : "en";
-    document.title = ui.pageTitle;
+    document.title = (ui.pageTitles && ui.pageTitles[pageType]) || ui.pageTitle;
 
     // Header & Nav
     setText("skip-link", ui.actions.skipToContent);
@@ -119,6 +122,7 @@
 
     renderAbout();
     renderResearch();
+    renderResearchLinks();
     renderPublicationFilters();
     renderPublications();
     renderProjectFilters();
@@ -126,6 +130,26 @@
     renderTeaching();
     renderCV();
     renderMath();
+  }
+
+  function renderResearchLinks() {
+    const bar = document.getElementById("research-links");
+    if (!bar) return;
+    const ui = data.ui[state.lang];
+    const pubCount = data.publications.length;
+    const projCount = data.projects.length;
+    bar.innerHTML = `
+      <a href="${basePath}publicacoes/" class="btn-secondary">
+        <span>${escapeHtml(ui.actions.allPublicationsLink)}</span>
+        <span class="pill-count">${pubCount}</span>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a href="${basePath}projetos/" class="btn-secondary">
+        <span>${escapeHtml(ui.actions.allProjectsLink)}</span>
+        <span class="pill-count">${projCount}</span>
+        <span aria-hidden="true">→</span>
+      </a>
+    `;
   }
 
   function renderMath(container) {
@@ -467,8 +491,9 @@
     grid.innerHTML = items
       .map((proj) => {
         const titleText = escapeHtml(t(proj.title));
-        const primaryHref = proj.caseStudyUrl || proj.url;
-        const isExternalTitle = !proj.caseStudyUrl && Boolean(proj.url);
+        const resolvedCaseUrl = proj.caseStudyUrl ? `${basePath}${proj.caseStudyUrl}` : "";
+        const primaryHref = resolvedCaseUrl || proj.url;
+        const isExternalTitle = !resolvedCaseUrl && Boolean(proj.url);
         const titleHtml = primaryHref
           ? `<a href="${escapeHtml(primaryHref)}"${isExternalTitle ? ' target="_blank" rel="noopener noreferrer"' : ""}>${titleText}${isExternalTitle ? " ↗" : ""}</a>`
           : titleText;
@@ -477,9 +502,9 @@
           .join("");
 
         const actionButtons = [];
-        if (proj.caseStudyUrl) {
+        if (resolvedCaseUrl) {
           actionButtons.push(
-            `<a href="${escapeHtml(proj.caseStudyUrl)}" class="btn-primary btn-sm"><span>${escapeHtml(ui.actions.viewCaseStudy)}</span><span aria-hidden="true">→</span></a>`
+            `<a href="${escapeHtml(resolvedCaseUrl)}" class="btn-primary btn-sm"><span>${escapeHtml(ui.actions.viewCaseStudy)}</span><span aria-hidden="true">→</span></a>`
           );
         }
         if (proj.url) {
@@ -777,8 +802,9 @@
   }
 
   function initScrollSpy() {
+    if (pageType !== "home") return;
     const sections = document.querySelectorAll("main section[id]");
-    const navLinks = document.querySelectorAll(".main-nav .nav-link");
+    const navLinks = document.querySelectorAll('.main-nav .nav-link[href^="#"]');
     if (!sections.length || !navLinks.length || !("IntersectionObserver" in window)) return;
 
     const observer = new IntersectionObserver(

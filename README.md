@@ -18,13 +18,11 @@ O layout adota uma abordagem híbrida inspirada no [AcademicPages](https://githu
 
 ```text
 athosjda.github.io/
-├── index.html          # Estrutura semântica da página inicial
-├── css/
-│   └── styles.css      # Sistema visual, responsivo, dark mode, estudos de caso e @media print
-├── js/
-│   ├── data.js         # Dados bilíngues (editar aqui para atualizar o site)
-│   └── main.js         # Renderização, filtros, idioma, tema e modal BibTeX
+├── index.html          # Página inicial (Sobre, Pesquisa, Ensino e Habilidades)
+├── publicacoes/
+│   └── index.html      # Página dedicada de Publicações com filtros e BibTeX
 ├── projetos/
+│   ├── index.html      # Página dedicada de Projetos e Estudos de Caso
 │   ├── previsao-atrasos-voos/
 │   │   ├── index.html      # Estudo de caso D15 (ANAC) — HTML estático PT + EN
 │   │   ├── case-study.js   # Alternância PT/EN, tema sincronizado e KaTeX
@@ -32,6 +30,11 @@ athosjda.github.io/
 │   └── tc-ecmp/
 │       ├── index.html      # Estudo de caso do TCC ((1+1)-EA vs. Blossom)
 │       └── case-study.js   # Alternância PT/EN, tema sincronizado e KaTeX
+├── css/
+│   └── styles.css      # Sistema visual, responsivo, dark mode, estudos de caso e @media print
+├── js/
+│   ├── data.js         # Dados bilíngues (editar aqui para atualizar o site)
+│   └── main.js         # Renderização multipágina, filtros, idioma, tema e modal BibTeX
 ├── images/
 │   └── me.jpg          # Foto de perfil (substitua mantendo o nome para atualizar)
 └── assets/

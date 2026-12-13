@@ -41,6 +41,11 @@ window.PORTFOLIO_DATA = {
   ui: {
     pt: {
       pageTitle: "Athos José de Araújo — Ciência da Computação",
+      pageTitles: {
+        home: "Athos José de Araújo — Ciência da Computação",
+        publications: "Publicações — Athos José de Araújo",
+        projects: "Projetos — Athos José de Araújo"
+      },
       nav: {
         about: "Sobre",
         research: "Pesquisa",
@@ -57,6 +62,8 @@ window.PORTFOLIO_DATA = {
         viewCode: "Código",
         viewCaseStudy: "Ler estudo de caso",
         viewPaper: "Anais",
+        allPublicationsLink: "Ver todas as publicações",
+        allProjectsLink: "Ver projetos e estudos de caso",
         bibtex: "BibTeX",
         copyBibtex: "Copiar BibTeX",
         bibtexCopied: "BibTeX copiado",
@@ -113,6 +120,11 @@ window.PORTFOLIO_DATA = {
     },
     en: {
       pageTitle: "Athos José de Araújo — Computer Science",
+      pageTitles: {
+        home: "Athos José de Araújo — Computer Science",
+        publications: "Publications — Athos José de Araújo",
+        projects: "Projects — Athos José de Araújo"
+      },
       nav: {
         about: "About",
         research: "Research",
@@ -129,6 +141,8 @@ window.PORTFOLIO_DATA = {
         viewCode: "Code",
         viewCaseStudy: "Read case study",
         viewPaper: "Proceedings",
+        allPublicationsLink: "View all publications",
+        allProjectsLink: "View projects and case studies",
         bibtex: "BibTeX",
         copyBibtex: "Copy BibTeX",
         bibtexCopied: "BibTeX copied",

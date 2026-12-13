@@ -828,6 +828,13 @@ img {
   align-items: stretch;
 }
 
+.research-links-bar {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
 .research-lines {
   list-style: none;
   margin: 0;
